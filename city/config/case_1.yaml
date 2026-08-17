@@ -1,0 +1,6 @@
+map: Town03
+weather: ClearNoon
+npc_count: 25
+pedestrian_count: 25
+duration: 180
+ego_model: vehicle.audi.tt

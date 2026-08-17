@@ -1,0 +1,2 @@
+{"time": 1762761940.5515203, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762761941.20397, "attack": "steering.aborted_before_start", "info": null}

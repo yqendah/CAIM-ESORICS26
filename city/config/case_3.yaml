@@ -1,0 +1,6 @@
+map: Town01
+weather: HardRainNoon
+npc_count: 50
+pedestrian_count: 25
+duration: 300
+ego_model: vehicle.audi.tt

@@ -1,0 +1,36 @@
+{"time": 1762948488.8814616, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762948489.1336486, "attack": "steering.aborted_before_start", "info": null}
+{"time": 1762948499.8603113, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762948499.8614705, "attack": "throttle.aborted_before_start", "info": null}
+{"time": 1762948516.3969264, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1762948517.4498117, "attack": "gps_spoof.listener_added", "info": {"sensor_id": 169}}
+{"time": 1762948517.4631364, "attack": "gps_spoof.sample", "info": {"sensor_id": 169, "orig_lat": -0.0023831872956473045, "orig_lon": 0.00279981171694651, "spoof_lat": -0.0017831872956473047, "spoof_lon": 0.00239981171694651, "t": 1762948517.4631321}}
+{"type": "gnss_spoof", "sensor_id": 169, "lat": -0.0017831872956473047, "lon": 0.00239981171694651}
+{"time": 1762948517.5397515, "attack": "gps_spoof.sample", "info": {"sensor_id": 169, "orig_lat": -0.0023831872956473045, "orig_lon": 0.00279981171694651, "spoof_lat": -0.0017831872956473047, "spoof_lon": 0.00239981171694651, "t": 1762948517.5397449}}
+{"type": "gnss_spoof", "sensor_id": 169, "lat": -0.0017831872956473047, "lon": 0.00239981171694651}
+{"time": 1762948517.6150625, "attack": "gps_spoof.sample", "info": {"sensor_id": 169, "orig_lat": -0.0023831872956473045, "orig_lon": 0.00279981171694651, "spoof_lat": -0.0017831872956473047, "spoof_lon": 0.00239981171694651, "t": 1762948517.615059}}
+{"type": "gnss_spoof", "sensor_id": 169, "lat": -0.0017831872956473047, "lon": 0.00239981171694651}
+{"time": 1762948517.6925778, "attack": "gps_spoof.sample", "info": {"sensor_id": 169, "orig_lat": -0.0023831872956473045, "orig_lon": 0.00279981171694651, "spoof_lat": -0.0017831872956473047, "spoof_lon": 0.00239981171694651, "t": 1762948517.692574}}
+{"type": "gnss_spoof", "sensor_id": 169, "lat": -0.0017831872956473047, "lon": 0.00239981171694651}
+{"time": 1762948517.7794063, "attack": "gps_spoof.sample", "info": {"sensor_id": 169, "orig_lat": -0.0023831872956473045, "orig_lon": 0.00279981171694651, "spoof_lat": -0.0017831872956473047, "spoof_lon": 0.00239981171694651, "t": 1762948517.7794034}}
+{"type": "gnss_spoof", "sensor_id": 169, "lat": -0.0017831872956473047, "lon": 0.00239981171694651}
+{"time": 1762948517.8507454, "attack": "gps_spoof.end", "info": {"sensors_affected": [169]}}
+{"time": 1762948550.6831527, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1762948551.841474, "attack": "sensor_dos.destroyed", "info": {"old_id": 166, "type": "sensor.camera.rgb"}}
+{"time": 1762948552.0937955, "attack": "sensor_dos.aborted_during_down", "info": null}
+{"time": 1762948642.6206613, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762948643.70707, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.7070663}}
+{"time": 1762948643.757648, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.7576442}}
+{"time": 1762948643.8082542, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.808249}}
+{"time": 1762948643.858785, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.8587823}}
+{"time": 1762948643.9092488, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.9092457}}
+{"time": 1762948643.9597616, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948643.959759}}
+{"time": 1762948644.0102835, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948644.0102797}}
+{"time": 1762948644.0609434, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948644.0609405}}
+{"time": 1762948644.111598, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948644.1115925}}
+{"time": 1762948644.162472, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762948644.162468}}
+{"time": 1762948644.8048904, "attack": "steering.end", "info": null}
+{"time": 1762948705.1453595, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762948705.147632, "attack": "throttle.aborted_before_start", "info": null}
+{"time": 1762948724.837827, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1762948725.8464253, "attack": "gps_spoof.listener_added", "info": {"sensor_id": 169}}

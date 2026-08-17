@@ -1,0 +1,254 @@
+{"time": 1762264024.8065834, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762264025.8941596, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264025.8941562}}
+{"time": 1762264025.9445786, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264025.9445753}}
+{"time": 1762264025.9951878, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264025.9951851}}
+{"time": 1762264026.0457022, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.0456977}}
+{"time": 1762264026.0962589, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.0962567}}
+{"time": 1762264026.1467712, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.1467686}}
+{"time": 1762264026.197151, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.1971447}}
+{"time": 1762264026.2476296, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.2476273}}
+{"time": 1762264026.2981043, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.2981026}}
+{"time": 1762264026.3484478, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264026.3484457}}
+{"time": 1762264027.2015345, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.201532}}
+{"time": 1762264027.2518597, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.2518575}}
+{"time": 1762264027.3021984, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.3021965}}
+{"time": 1762264027.3525891, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.352587}}
+{"time": 1762264027.4030874, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.4030852}}
+{"time": 1762264027.453589, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.4535863}}
+{"time": 1762264027.5040855, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.5040812}}
+{"time": 1762264027.5546856, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.5546834}}
+{"time": 1762264027.6050847, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.605083}}
+{"time": 1762264027.6555893, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264027.6555855}}
+{"time": 1762264028.5087872, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.5087836}}
+{"time": 1762264028.55943, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.559426}}
+{"time": 1762264028.6100307, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.6100285}}
+{"time": 1762264028.6605139, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.6605117}}
+{"time": 1762264028.7109747, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.7109728}}
+{"time": 1762264028.7613697, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.7613676}}
+{"time": 1762264028.811729, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.8117268}}
+{"time": 1762264028.862199, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.8621972}}
+{"time": 1762264028.9126303, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.9126284}}
+{"time": 1762264028.9630241, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1762264028.9630218}}
+{"time": 1762264029.8168046, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264029.816802}}
+{"time": 1762264029.8673189, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264029.867317}}
+{"time": 1762264029.9177306, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264029.917728}}
+{"time": 1762264029.9681728, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264029.96817}}
+{"time": 1762264030.0188036, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.0187998}}
+{"time": 1762264030.0694015, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.0693989}}
+{"time": 1762264030.1200004, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.119996}}
+{"time": 1762264030.1706603, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.1706562}}
+{"time": 1762264030.2212167, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.221214}}
+{"time": 1762264030.2717953, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1762264030.2717924}}
+{"time": 1762264030.7249823, "attack": "steering.end", "info": null}
+{"time": 1762264033.4147036, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762264034.4537833, "attack": "throttle.pre_attack_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1762264034.454348, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.4543443}}
+{"time": 1762264034.4949353, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.4949312}}
+{"time": 1762264034.535544, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.5355406}}
+{"time": 1762264034.5762393, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.576236}}
+{"time": 1762264034.61674, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.6167367}}
+{"time": 1762264034.6572213, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.6572185}}
+{"time": 1762264034.697762, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.6977592}}
+{"time": 1762264034.7382085, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.7382052}}
+{"time": 1762264034.7787166, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.7787137}}
+{"time": 1762264034.8191526, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.8191495}}
+{"time": 1762264034.8597567, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.8597538}}
+{"time": 1762264034.9003065, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.9003031}}
+{"time": 1762264034.940801, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.9407983}}
+{"time": 1762264034.9813495, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264034.9813442}}
+{"time": 1762264035.0219867, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.0219812}}
+{"time": 1762264035.0627012, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.0626981}}
+{"time": 1762264035.1032612, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.1032574}}
+{"time": 1762264035.143824, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.1438196}}
+{"time": 1762264035.1845942, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.184589}}
+{"time": 1762264035.226445, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264035.2264411}}
+{"time": 1762264035.2670248, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1762264035.318444, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.318441}}
+{"time": 1762264035.3590806, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.359077}}
+{"time": 1762264035.3997319, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.3997293}}
+{"time": 1762264035.4402397, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.4402363}}
+{"time": 1762264035.4808192, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.4808161}}
+{"time": 1762264035.5213187, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.521315}}
+{"time": 1762264035.561859, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.5618553}}
+{"time": 1762264035.602477, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.602473}}
+{"time": 1762264035.6432376, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.6432343}}
+{"time": 1762264035.6838782, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.6838746}}
+{"time": 1762264035.7246153, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.7246108}}
+{"time": 1762264035.7652583, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.7652552}}
+{"time": 1762264035.8057718, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.8057687}}
+{"time": 1762264035.8462956, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.8462923}}
+{"time": 1762264035.8868687, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.8868659}}
+{"time": 1762264035.9274952, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.9274912}}
+{"time": 1762264035.9680192, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264035.9680161}}
+{"time": 1762264036.0087273, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.008724}}
+{"time": 1762264036.049327, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.049323}}
+{"time": 1762264036.0898197, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.0898173}}
+{"time": 1762264036.1304076, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.000731037576538466}}
+{"time": 1762264036.181468, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.1814659}}
+{"time": 1762264036.2219548, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.2219517}}
+{"time": 1762264036.2624185, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.2624156}}
+{"time": 1762264036.3029652, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.3029618}}
+{"time": 1762264036.3435464, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.3435433}}
+{"time": 1762264036.3840528, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.3840504}}
+{"time": 1762264036.424668, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.4246647}}
+{"time": 1762264036.465203, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.4652002}}
+{"time": 1762264036.5056667, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.5056636}}
+{"time": 1762264036.5463946, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.5463912}}
+{"time": 1762264036.586967, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.586964}}
+{"time": 1762264036.6275144, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.627511}}
+{"time": 1762264036.6680179, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.6680145}}
+{"time": 1762264036.7086143, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.7086112}}
+{"time": 1762264036.7492054, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.7492023}}
+{"time": 1762264036.7897816, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.7897768}}
+{"time": 1762264036.8305438, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.830541}}
+{"time": 1762264036.8711047, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.8711011}}
+{"time": 1762264036.9116583, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.9116547}}
+{"time": 1762264036.9522853, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762264036.9522808}}
+{"time": 1762264036.9928246, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 1.6630433576875183}}
+{"time": 1762264037.043904, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.0439012}}
+{"time": 1762264037.0845273, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.0845234}}
+{"time": 1762264037.125323, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.1253202}}
+{"time": 1762264037.1658328, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.1658287}}
+{"time": 1762264037.2064173, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.2064118}}
+{"time": 1762264037.2470539, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.2470508}}
+{"time": 1762264037.2876763, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.287673}}
+{"time": 1762264037.3281713, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.3281686}}
+{"time": 1762264037.3686962, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.3686938}}
+{"time": 1762264037.4092793, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.4092746}}
+{"time": 1762264037.4499233, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.44992}}
+{"time": 1762264037.4905422, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.490538}}
+{"time": 1762264037.5311632, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.5311594}}
+{"time": 1762264037.5716803, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.571677}}
+{"time": 1762264037.612296, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.6122935}}
+{"time": 1762264037.6528194, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.652816}}
+{"time": 1762264037.693355, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.6933498}}
+{"time": 1762264037.7340145, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.734011}}
+{"time": 1762264037.7746105, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.774607}}
+{"time": 1762264037.8152392, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.8152359}}
+{"time": 1762264037.8557444, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0013913644768494807}}
+{"time": 1762264037.9071157, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.9071126}}
+{"time": 1762264037.9475956, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.9475925}}
+{"time": 1762264037.9881804, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264037.9881778}}
+{"time": 1762264038.028676, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.028673}}
+{"time": 1762264038.0692198, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.0692167}}
+{"time": 1762264038.1098464, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.1098433}}
+{"time": 1762264038.1504202, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.1504157}}
+{"time": 1762264038.1910539, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.1910508}}
+{"time": 1762264038.2315722, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.2315688}}
+{"time": 1762264038.2722352, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.2722318}}
+{"time": 1762264038.3128474, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.3128448}}
+{"time": 1762264038.353386, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.3533823}}
+{"time": 1762264038.3941324, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.39413}}
+{"time": 1762264038.434642, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.4346383}}
+{"time": 1762264038.4751847, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.4751818}}
+{"time": 1762264038.5157883, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.5157843}}
+{"time": 1762264038.5563295, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.5563266}}
+{"time": 1762264038.5968077, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.5968046}}
+{"time": 1762264038.6372938, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.6372902}}
+{"time": 1762264038.6778462, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1762264038.6778436}}
+{"time": 1762264038.7184215, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 9.741003428421994e-05}}
+{"time": 1762264038.7714348, "attack": "throttle.end", "info": {"final_speed_m_s": 9.741003428421994e-05}}
+{"time": 1762264044.2900865, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1762264045.344604, "attack": "gps_spoof.listener_added", "info": {"sensor_id": 171}}
+{"time": 1762264045.3660018, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022036358156568223, "orig_lon": 0.0028087833553815116, "spoof_lat": -0.0016036358156568224, "spoof_lon": 0.0024087833553815114, "t": 1762264045.3659987}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016036358156568224, "lon": 0.0024087833553815114}
+{"time": 1762264045.452257, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002206772709161302, "orig_lon": 0.002807280771747905, "spoof_lat": -0.001606772709161302, "spoof_lon": 0.0024072807717479047, "t": 1762264045.4522524}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001606772709161302, "lon": 0.0024072807717479047}
+{"time": 1762264045.540599, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022098575152931007, "orig_lon": 0.0028056238450036262, "spoof_lat": -0.0016098575152931009, "spoof_lon": 0.002405623845003626, "t": 1762264045.540595}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016098575152931009, "lon": 0.002405623845003626}
+{"time": 1762264045.6393917, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002212856514331799, "orig_lon": 0.0028038218960469373, "spoof_lat": -0.0016128565143317991, "spoof_lon": 0.002403821896046937, "t": 1762264045.639388}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016128565143317991, "lon": 0.002403821896046937}
+{"time": 1762264045.740477, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.00221573735727734, "orig_lon": 0.0028018732800133674, "spoof_lat": -0.00161573735727734, "spoof_lon": 0.002401873280013367, "t": 1762264045.7404728}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.00161573735727734, "lon": 0.002401873280013367}
+{"time": 1762264045.8385603, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022184803057567837, "orig_lon": 0.002799788414377479, "spoof_lat": -0.0016184803057567839, "spoof_lon": 0.002399788414377479, "t": 1762264045.8385558}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016184803057567839, "lon": 0.002399788414377479}
+{"time": 1762264045.936208, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022210667179734904, "orig_lon": 0.0027975645576985494, "spoof_lat": -0.0016210667179734906, "spoof_lon": 0.0023975645576985493, "t": 1762264045.936204}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016210667179734906, "lon": 0.0023975645576985493}
+{"time": 1762264046.0346572, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.00222349700514354, "orig_lon": 0.0027952134981715257, "spoof_lat": -0.0016234970051435403, "spoof_lon": 0.0023952134981715255, "t": 1762264046.0346532}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016234970051435403, "lon": 0.0023952134981715255}
+{"time": 1762264046.1388326, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002225809410364441, "orig_lon": 0.002792745927415149, "spoof_lat": -0.001625809410364441, "spoof_lon": 0.002392745927415149, "t": 1762264046.1388283}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001625809410364441, "lon": 0.002392745927415149}
+{"time": 1762264046.2440274, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022279807684624235, "orig_lon": 0.0027901602005649642, "spoof_lat": -0.0016279807684624237, "spoof_lon": 0.002390160200564964, "t": 1762264046.2440224}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016279807684624237, "lon": 0.002390160200564964}
+{"time": 1762264046.350051, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002230005596556122, "orig_lon": 0.002787455495188753, "spoof_lat": -0.0016300055965561221, "spoof_lon": 0.002387455495188753, "t": 1762264046.3500457}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016300055965561221, "lon": 0.002387455495188753}
+{"time": 1762264046.4684098, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002231884580005687, "orig_lon": 0.0027846411321848464, "spoof_lat": -0.0016318845800056873, "spoof_lon": 0.0023846411321848462, "t": 1762264046.4684055}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016318845800056873, "lon": 0.0023846411321848462}
+{"time": 1762264046.576821, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002233617718811113, "orig_lon": 0.002781720401282065, "spoof_lat": -0.001633617718811113, "spoof_lon": 0.002381720401282065, "t": 1762264046.5768178}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001633617718811113, "lon": 0.002381720401282065}
+{"time": 1762264046.6889179, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022352041905401706, "orig_lon": 0.002778705364819422, "spoof_lat": -0.0016352041905401708, "spoof_lon": 0.0023787053648194217, "t": 1762264046.6889148}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016352041905401708, "lon": 0.0023787053648194217}
+{"time": 1762264046.8047638, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002236642898616573, "orig_lon": 0.00277560205396642, "spoof_lat": -0.0016366428986165733, "spoof_lon": 0.00237560205396642, "t": 1762264046.8047597}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016366428986165733, "lon": 0.00237560205396642}
+{"time": 1762264046.9232087, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022379755129386687, "orig_lon": 0.0027724291105198006, "spoof_lat": -0.0016379755129386688, "spoof_lon": 0.0023724291105198005, "t": 1762264046.9232051}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016379755129386688, "lon": 0.0023724291105198005}
+{"time": 1762264047.0424874, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002239166257705531, "orig_lon": 0.0027691920173608634, "spoof_lat": -0.001639166257705531, "spoof_lon": 0.002369192017360863, "t": 1762264047.042484}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001639166257705531, "lon": 0.002369192017360863}
+{"time": 1762264047.1585405, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022402288401205395, "orig_lon": 0.002765908593854091, "spoof_lat": -0.0016402288401205396, "spoof_lon": 0.002365908593854091, "t": 1762264047.158536}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016402288401205396, "lon": 0.002365908593854091}
+{"time": 1762264047.2817523, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022411425623065223, "orig_lon": 0.0027625856936011554, "spoof_lat": -0.0016411425623065225, "spoof_lon": 0.002362585693601155, "t": 1762264047.281748}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016411425623065225, "lon": 0.002362585693601155}
+{"time": 1762264047.4088714, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022418915239074866, "orig_lon": 0.0027592389428139352, "spoof_lat": -0.0016418915239074868, "spoof_lon": 0.002359238942813935, "t": 1762264047.4088674}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016418915239074868, "lon": 0.002359238942813935}
+{"time": 1762264047.5419743, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022425088963557004, "orig_lon": 0.002755866696628081, "spoof_lat": -0.0016425088963557006, "spoof_lon": 0.0023558666966280806, "t": 1762264047.5419703}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016425088963557006, "lon": 0.0023558666966280806}
+{"time": 1762264047.6727355, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022430263432910457, "orig_lon": 0.0027524733413487484, "spoof_lat": -0.0016430263432910459, "spoof_lon": 0.002352473341348748, "t": 1762264047.6727316}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016430263432910459, "lon": 0.002352473341348748}
+{"time": 1762264047.7992132, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022434540080440474, "orig_lon": 0.0027490596994081654, "spoof_lat": -0.0016434540080440476, "spoof_lon": 0.002349059699408165, "t": 1762264047.7992105}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016434540080440476, "lon": 0.002349059699408165}
+{"time": 1762264047.927924, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002243812588491852, "orig_lon": 0.002745632350264014, "spoof_lat": -0.0016438125884918522, "spoof_lon": 0.002345632350264014, "t": 1762264047.9279196}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016438125884918522, "lon": 0.002345632350264014}
+{"time": 1762264048.0629895, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022441075675158195, "orig_lon": 0.0027421937612129225, "spoof_lat": -0.0016441075675158196, "spoof_lon": 0.0023421937612129223, "t": 1762264048.0629861}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016441075675158196, "lon": 0.0023421937612129223}
+{"time": 1762264048.2022586, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022443570386244493, "orig_lon": 0.0027387494151362942, "spoof_lat": -0.0016443570386244495, "spoof_lon": 0.002338749415136294, "t": 1762264048.202255}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016443570386244495, "lon": 0.002338749415136294}
+{"time": 1762264048.365297, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002244563880330455, "orig_lon": 0.002735300956898548, "spoof_lat": -0.0016445638803304552, "spoof_lon": 0.0023353009568985476, "t": 1762264048.3652935}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016445638803304552, "lon": 0.0023353009568985476}
+{"time": 1762264048.5002053, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002244743033485554, "orig_lon": 0.002731851950372601, "spoof_lat": -0.0016447430334855543, "spoof_lon": 0.0023318519503726007, "t": 1762264048.5002017}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016447430334855543, "lon": 0.0023318519503726007}
+{"time": 1762264048.635221, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022448768157973366, "orig_lon": 0.002728403492134697, "spoof_lat": -0.0016448768157973368, "spoof_lon": 0.002328403492134697, "t": 1762264048.635218}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016448768157973368, "lon": 0.002328403492134697}
+{"time": 1762264048.7681546, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022449827724861735, "orig_lon": 0.0027249564046170735, "spoof_lat": -0.0016449827724861737, "spoof_lon": 0.0023249564046170733, "t": 1762264048.7681506}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016449827724861737, "lon": 0.0023249564046170733}
+{"time": 1762264048.906543, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245064878641056, "orig_lon": 0.0027215104136756683, "spoof_lat": -0.001645064878641056, "spoof_lon": 0.002321510413675668, "t": 1762264048.90654}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001645064878641056, "lon": 0.002321510413675668}
+{"time": 1762264049.0411646, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245135059528957, "orig_lon": 0.0027180652451664357, "spoof_lat": -0.0016451350595289571, "spoof_lon": 0.0023180652451664356, "t": 1762264049.0411615}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016451350595289571, "lon": 0.0023180652451664356}
+{"time": 1762264049.1820214, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022451887917727493, "orig_lon": 0.0027146203508012336, "spoof_lat": -0.0016451887917727495, "spoof_lon": 0.0023146203508012334, "t": 1762264049.1820176}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016451887917727495, "lon": 0.0023146203508012334}
+{"time": 1762264049.3143153, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245235670414827, "orig_lon": 0.0027111751822919378, "spoof_lat": -0.001645235670414827, "spoof_lon": 0.0023111751822919376, "t": 1762264049.3143113}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001645235670414827, "lon": 0.0023111751822919376}
+{"time": 1762264049.4579751, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022452713091500954, "orig_lon": 0.002707729465494475, "spoof_lat": -0.0016452713091500955, "spoof_lon": 0.0023077294654944747, "t": 1762264049.457971}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016452713091500955, "lon": 0.0023077294654944747}
+{"time": 1762264049.5921354, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245304480588743, "orig_lon": 0.002704282926264791, "spoof_lat": -0.001645304480588743, "spoof_lon": 0.002304282926264791, "t": 1762264049.5921314}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001645304480588743, "lon": 0.002304282926264791}
+{"time": 1762264049.7249756, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022453295647773684, "orig_lon": 0.0027008352904588097, "spoof_lat": -0.0016453295647773686, "spoof_lon": 0.0023008352904588096, "t": 1762264049.7249715}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016453295647773686, "lon": 0.0023008352904588096}
+{"time": 1762264049.8567312, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245354923110055, "orig_lon": 0.00269738710636468, "spoof_lat": -0.0016453549231100553, "spoof_lon": 0.0022973871063646798, "t": 1762264049.856726}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016453549231100553, "lon": 0.0022973871063646798}
+{"time": 1762264049.9990842, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245374250273231, "orig_lon": 0.0026939386481264625, "spoof_lat": -0.0016453742502732312, "spoof_lon": 0.0022939386481264624, "t": 1762264049.9990804}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016453742502732312, "lon": 0.0022939386481264624}
+{"time": 1762264050.1537688, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022453953593728447, "orig_lon": 0.0026904893674560316, "spoof_lat": -0.0016453953593728449, "spoof_lon": 0.0022904893674560315, "t": 1762264050.1537647}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016453953593728449, "lon": 0.0022904893674560315}
+{"time": 1762264050.2991533, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454112597351523, "orig_lon": 0.002687039812641513, "spoof_lat": -0.0016454112597351525, "spoof_lon": 0.002287039812641513, "t": 1762264050.2991493}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454112597351525, "lon": 0.002287039812641513}
+{"time": 1762264050.4385915, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454241445126993, "orig_lon": 0.0026835905319710484, "spoof_lat": -0.0016454241445126995, "spoof_lon": 0.002283590531971048, "t": 1762264050.4385877}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454241445126995, "lon": 0.002283590531971048}
+{"time": 1762264050.5789492, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454282566800507, "orig_lon": 0.0026801417995886948, "spoof_lat": -0.001645428256680051, "spoof_lon": 0.0022801417995886946, "t": 1762264050.578944}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.001645428256680051, "lon": 0.0022801417995886946}
+{"time": 1762264050.7089634, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454333283516334, "orig_lon": 0.0026766933413504006, "spoof_lat": -0.0016454333283516336, "spoof_lon": 0.0022766933413504004, "t": 1762264050.7089598}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454333283516336, "lon": 0.0022766933413504004}
+{"time": 1762264050.8442628, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454329171418402, "orig_lon": 0.0026732448831120878, "spoof_lat": -0.0016454329171418404, "spoof_lon": 0.0022732448831120876, "t": 1762264050.844259}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454329171418404, "lon": 0.0022732448831120876}
+{"time": 1762264050.9779897, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454337395803456, "orig_lon": 0.0026697969731619047, "spoof_lat": -0.0016454337395803457, "spoof_lon": 0.0022697969731619045, "t": 1762264050.9779854}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454337395803457, "lon": 0.0022697969731619045}
+{"time": 1762264051.1251147, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454292162095092, "orig_lon": 0.00266634933735577, "spoof_lat": -0.0016454292162095094, "spoof_lon": 0.00226634933735577, "t": 1762264051.125111}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454292162095094, "lon": 0.00226634933735577}
+{"time": 1762264051.2623773, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.002245427023063246, "orig_lon": 0.00266290170154963, "spoof_lat": -0.0016454270230632463, "spoof_lon": 0.00226290170154963, "t": 1762264051.2623742}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454270230632463, "lon": 0.00226290170154963}
+{"time": 1762264051.3978717, "attack": "gps_spoof.sample", "info": {"sensor_id": 171, "orig_lat": -0.0022454200323957793, "orig_lon": 0.002659454065743472, "spoof_lat": -0.0016454200323957795, "spoof_lon": 0.002259454065743472, "t": 1762264051.3978674}}
+{"type": "gnss_spoof", "sensor_id": 171, "lat": -0.0016454200323957795, "lon": 0.002259454065743472}
+{"time": 1762264051.459596, "attack": "gps_spoof.end", "info": {"sensors_affected": [171]}}
+{"time": 1762264054.735379, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1762264056.0675375, "attack": "sensor_dos.destroyed", "info": {"old_id": 168, "type": "sensor.camera.rgb"}}
+{"time": 1762264066.3084884, "attack": "sensor_dos.respawned", "info": {"new_id": 172, "type": "sensor.camera.rgb"}}

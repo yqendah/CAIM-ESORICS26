@@ -1,0 +1,9 @@
+{"time": 1762765178.0337248, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762765178.7362797, "attack": "steering.aborted_before_start", "info": null}
+{"time": 1762765230.80721, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762765230.8588204, "attack": "throttle.aborted_before_start", "info": null}
+{"time": 1762765269.4953997, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1762765270.58165, "attack": "gps_spoof.listener_added", "info": {"sensor_id": 170}}
+{"time": 1762765270.5819283, "attack": "gps_spoof.end", "info": {"sensors_affected": [170]}}
+{"time": 1762765324.2236307, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1762765324.728041, "attack": "sensor_dos.aborted_before_start", "info": null}

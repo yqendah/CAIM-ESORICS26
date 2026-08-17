@@ -1,0 +1,34 @@
+{
+  "GPS_Spoofing": {
+    "description": "An attacker manipulates the vehicle's GPS readings to mislead navigation systems.",
+    "damage_scenarios": ["Position_Deviation", "Lane_Departure", "Route_Misdirection"]
+  },
+  "LiDAR_Spoofing": {
+    "description": "False LiDAR signals make the vehicle misinterpret obstacle locations.",
+    "damage_scenarios": ["Obstacle_Missed", "False_Braking", "Unsafe_Merging"]
+  },
+  "Camera_Spoofing": {
+    "description": "Camera sensors are tampered or fooled to misinterpret traffic lights, signs, or obstacles.",
+    "damage_scenarios": ["Traffic_Light_Missed", "Obstacle_Missed", "Wrong_Sign_Interpretation"]
+  },
+  "CAN_Injection": {
+    "description": "Injection of malicious messages on the CAN bus to manipulate actuators or sensors.",
+    "damage_scenarios": ["Unexpected_Acceleration", "Unexpected_Braking", "Steering_Malfunction"]
+  },
+  "ECU_DoS": {
+    "description": "Denial of Service attack on an ECU causing delayed or lost commands.",
+    "damage_scenarios": ["Control_Latency", "Loss_Of_Actuation", "Delayed_Sensor_Response"]
+  },
+  "Infotainment_REST_Attack": {
+    "description": "Unauthorized access to the infotainment system via exposed APIs.",
+    "damage_scenarios": ["Audio_Distraction", "System_Freeze", "Unauthorized_Command_Execution"]
+  },
+  "Firmware_Manipulation": {
+    "description": "Compromised ECU firmware causing persistent unsafe behavior.",
+    "damage_scenarios": ["Persistent_Control_Malfunction", "Unauthorized_Actuation"]
+  },
+  "Radar_Jamming": {
+    "description": "Radar sensors are jammed or blocked causing inability to detect objects.",
+    "damage_scenarios": ["Obstacle_Missed", "Unsafe_Following_Distance"]
+  }
+}

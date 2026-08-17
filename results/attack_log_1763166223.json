@@ -1,0 +1,92 @@
+{"time": 1763166226.543971, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1763166226.7452893, "attack": "steering.aborted_before_start", "info": null}
+{"time": 1763166491.0228446, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1763166491.0250049, "attack": "throttle.aborted_before_start", "info": null}
+{"time": 1763166612.5647774, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1763166613.5898378, "attack": "gps_spoof.listener_added", "info": {"sensor_id": 170}}
+{"time": 1763166628.6103985, "attack": "gps_spoof.end", "info": {"sensors_affected": [170]}}
+{"time": 1763166748.035084, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1763166749.038868, "attack": "sensor_dos.destroyed", "info": {"old_id": 167, "type": "sensor.camera.rgb"}}
+{"time": 1763166759.247389, "attack": "sensor_dos.respawn_exception", "info": {"err": "unable to attach actor: parent actor not found"}}
+{"time": 1763166903.5902789, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1763166904.671493, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.6714902}}
+{"time": 1763166904.7219896, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.7219863}}
+{"time": 1763166904.7724826, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.7724795}}
+{"time": 1763166904.8229582, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.822956}}
+{"time": 1763166904.873378, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.873375}}
+{"time": 1763166904.9238517, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.923849}}
+{"time": 1763166904.9742587, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166904.974256}}
+{"time": 1763166905.0246546, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166905.0246518}}
+{"time": 1763166905.0750628, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166905.0750601}}
+{"time": 1763166905.1254907, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166905.125488}}
+{"time": 1763166905.9783893, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166905.9783864}}
+{"time": 1763166906.0288215, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.0288186}}
+{"time": 1763166906.0793715, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.079369}}
+{"time": 1763166906.1298122, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.1298091}}
+{"time": 1763166906.180505, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.1805022}}
+{"time": 1763166906.2309906, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.2309875}}
+{"time": 1763166906.2814376, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.2814343}}
+{"time": 1763166906.3318756, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.3318722}}
+{"time": 1763166906.3823078, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.3823047}}
+{"time": 1763166906.4327693, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166906.4327662}}
+{"time": 1763166907.2855937, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.285591}}
+{"time": 1763166907.3360515, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.3360488}}
+{"time": 1763166907.3864725, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.3864694}}
+{"time": 1763166907.4369385, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.4369357}}
+{"time": 1763166907.487388, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.4873848}}
+{"time": 1763166907.5378654, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.5378625}}
+{"time": 1763166907.5884023, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.5883996}}
+{"time": 1763166907.6389112, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.6389084}}
+{"time": 1763166907.6894655, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.6894622}}
+{"time": 1763166907.7399898, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166907.7399867}}
+{"time": 1763166908.5932465, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.5932436}}
+{"time": 1763166908.6436481, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.6436453}}
+{"time": 1763166908.6940715, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.6940687}}
+{"time": 1763166908.7445128, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.7445095}}
+{"time": 1763166908.7949977, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.7949948}}
+{"time": 1763166908.8454442, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.845441}}
+{"time": 1763166908.8959746, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.8959713}}
+{"time": 1763166908.9464164, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.9464138}}
+{"time": 1763166908.9968884, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166908.9968853}}
+{"time": 1763166909.0473497, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166909.0473466}}
+{"time": 1763166909.8999841, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166909.8999815}}
+{"time": 1763166909.9504664, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166909.9504633}}
+{"time": 1763166910.000914, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.000911}}
+{"time": 1763166910.0514421, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.0514393}}
+{"time": 1763166910.1019447, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.1019418}}
+{"time": 1763166910.1525528, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.152551}}
+{"time": 1763166910.2029555, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.202953}}
+{"time": 1763166910.2533703, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.2533681}}
+{"time": 1763166910.3039052, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.3039021}}
+{"time": 1763166910.3543267, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166910.3543236}}
+{"time": 1763166911.2069561, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.2069535}}
+{"time": 1763166911.2574255, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.2574227}}
+{"time": 1763166911.307899, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.307896}}
+{"time": 1763166911.3583941, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.3583891}}
+{"time": 1763166911.4088805, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.4088776}}
+{"time": 1763166911.4594972, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.4594939}}
+{"time": 1763166911.5099277, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.5099247}}
+{"time": 1763166911.5603683, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.5603657}}
+{"time": 1763166911.610791, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.610788}}
+{"time": 1763166911.6614072, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166911.6614046}}
+{"time": 1763166912.514109, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.5141065}}
+{"time": 1763166912.5645704, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.5645678}}
+{"time": 1763166912.615102, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.6150994}}
+{"time": 1763166912.6656358, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.665633}}
+{"time": 1763166912.7161021, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.7160995}}
+{"time": 1763166912.7666607, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.766658}}
+{"time": 1763166912.8171406, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.8171377}}
+{"time": 1763166912.8676188, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.8676162}}
+{"time": 1763166912.9181619, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.918159}}
+{"time": 1763166912.9686217, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1763166912.9686193}}
+{"time": 1763166913.8215501, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166913.8215475}}
+{"time": 1763166913.872019, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166913.8720164}}
+{"time": 1763166913.9226773, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166913.9226747}}
+{"time": 1763166913.9731293, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166913.9731266}}
+{"time": 1763166914.02363, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.0236273}}
+{"time": 1763166914.07414, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.074138}}
+{"time": 1763166914.1245978, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.124595}}
+{"time": 1763166914.1750243, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.1750216}}
+{"time": 1763166914.225459, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.2254565}}
+{"time": 1763166914.2759056, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1763166914.2759027}}
+{"time": 1763166915.139046, "attack": "steering.end", "info": null}

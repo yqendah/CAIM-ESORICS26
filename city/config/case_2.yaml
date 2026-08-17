@@ -1,0 +1,6 @@
+map: Town05
+weather: WetCloudyNoon
+npc_count: 100
+pedestrian_count: 50
+duration: 240
+ego_model: vehicle.audi.tt

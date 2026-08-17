@@ -1,0 +1,411 @@
+{"time": 1761037485.1318471, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1761037486.2563748, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.256373}}
+{"time": 1761037486.306812, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.3068094}}
+{"time": 1761037486.3573353, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.3573334}}
+{"time": 1761037486.4076982, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.4076967}}
+{"time": 1761037486.458085, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.4580834}}
+{"time": 1761037486.5085304, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.508527}}
+{"time": 1761037486.5589306, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.5589266}}
+{"time": 1761037486.6092634, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.609261}}
+{"time": 1761037486.659697, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.659693}}
+{"time": 1761037486.7102559, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037486.7102525}}
+{"time": 1761037487.563265, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.563263}}
+{"time": 1761037487.6136053, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.6136034}}
+{"time": 1761037487.6641607, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.6641572}}
+{"time": 1761037487.7146876, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.714685}}
+{"time": 1761037487.765099, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.7650967}}
+{"time": 1761037487.8155625, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.8155584}}
+{"time": 1761037487.86616, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.8661578}}
+{"time": 1761037487.916484, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.9164817}}
+{"time": 1761037487.967116, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037487.9671113}}
+{"time": 1761037488.017537, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037488.017535}}
+{"time": 1761037488.870671, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037488.8706667}}
+{"time": 1761037488.921265, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037488.9212625}}
+{"time": 1761037488.971636, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037488.9716337}}
+{"time": 1761037489.0219967, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.0219948}}
+{"time": 1761037489.0724206, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.0724168}}
+{"time": 1761037489.1230762, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.1230698}}
+{"time": 1761037489.1737583, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.1737552}}
+{"time": 1761037489.2242997, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.2242978}}
+{"time": 1761037489.2746882, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.2746859}}
+{"time": 1761037489.3250883, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037489.325086}}
+{"time": 1761037490.1782138, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.178212}}
+{"time": 1761037490.2285686, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.2285666}}
+{"time": 1761037490.2790365, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.2790337}}
+{"time": 1761037490.3295562, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.329554}}
+{"time": 1761037490.3800116, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.3800094}}
+{"time": 1761037490.4303303, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.4303281}}
+{"time": 1761037490.4808292, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.480826}}
+{"time": 1761037490.5312998, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.5312977}}
+{"time": 1761037490.5816376, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.5816352}}
+{"time": 1761037490.6320555, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037490.6320524}}
+{"time": 1761037491.4852183, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.4852161}}
+{"time": 1761037491.53556, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.5355582}}
+{"time": 1761037491.5861022, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.586098}}
+{"time": 1761037491.6367335, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.6367314}}
+{"time": 1761037491.6870606, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.6870584}}
+{"time": 1761037491.7374516, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.7374485}}
+{"time": 1761037491.7879326, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.7879314}}
+{"time": 1761037491.838267, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.8382652}}
+{"time": 1761037491.8887374, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.8887355}}
+{"time": 1761037491.939073, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037491.939071}}
+{"time": 1761037492.7919412, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037492.7919378}}
+{"time": 1761037492.84255, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037492.8425477}}
+{"time": 1761037492.8929098, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037492.8929076}}
+{"time": 1761037492.9433172, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037492.9433136}}
+{"time": 1761037492.9938507, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037492.9938464}}
+{"time": 1761037493.0444846, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037493.0444825}}
+{"time": 1761037493.0948908, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037493.094888}}
+{"time": 1761037493.1463392, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037493.1463368}}
+{"time": 1761037493.1968043, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037493.1968026}}
+{"time": 1761037493.2471197, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037493.2471182}}
+{"time": 1761037494.099974, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.0999706}}
+{"time": 1761037494.1505969, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.1505952}}
+{"time": 1761037494.2009358, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.2009337}}
+{"time": 1761037494.2513363, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.2513323}}
+{"time": 1761037494.3019013, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.3018985}}
+{"time": 1761037494.3522868, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.3522844}}
+{"time": 1761037494.40263, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.402628}}
+{"time": 1761037494.453122, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.4531202}}
+{"time": 1761037494.5034778, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.5034764}}
+{"time": 1761037494.5537837, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037494.553782}}
+{"time": 1761037495.406342, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.4063396}}
+{"time": 1761037495.456764, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.4567623}}
+{"time": 1761037495.5071409, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.5071385}}
+{"time": 1761037495.5575962, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.557593}}
+{"time": 1761037495.6080527, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.6080499}}
+{"time": 1761037495.6584463, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.6584444}}
+{"time": 1761037495.708853, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.7088509}}
+{"time": 1761037495.7592719, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.7592676}}
+{"time": 1761037495.809958, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.8099556}}
+{"time": 1761037495.860392, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037495.8603885}}
+{"time": 1761037496.7256284, "attack": "steering.end", "info": null}
+{"time": 1761037613.9626386, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1761037615.0187619, "attack": "throttle.pre_attack_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037615.0192459, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.0192425}}
+{"time": 1761037615.0596604, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.059658}}
+{"time": 1761037615.1001487, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.1001444}}
+{"time": 1761037615.1407926, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.1407895}}
+{"time": 1761037615.1814127, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.181408}}
+{"time": 1761037615.2221293, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.2221243}}
+{"time": 1761037615.2629468, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.2629437}}
+{"time": 1761037615.3034563, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.303452}}
+{"time": 1761037615.3441327, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.3441286}}
+{"time": 1761037615.3846948, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.3846917}}
+{"time": 1761037615.4251883, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.4251852}}
+{"time": 1761037615.465731, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.4657261}}
+{"time": 1761037615.506271, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.5062683}}
+{"time": 1761037615.5467286, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.5467248}}
+{"time": 1761037615.5873654, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.5873623}}
+{"time": 1761037615.6278334, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.6278305}}
+{"time": 1761037615.6684148, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.6684103}}
+{"time": 1761037615.708992, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.708989}}
+{"time": 1761037615.7494729, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.7494676}}
+{"time": 1761037615.7902262, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.790221}}
+{"time": 1761037615.8307612, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0007205240028300537}}
+{"time": 1761037615.8820994, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.882095}}
+{"time": 1761037615.923186, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.923177}}
+{"time": 1761037615.9637988, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037615.963796}}
+{"time": 1761037616.0043027, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.0042987}}
+{"time": 1761037616.0450754, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.0450706}}
+{"time": 1761037616.08567, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.0856674}}
+{"time": 1761037616.1262238, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.1262195}}
+{"time": 1761037616.1669173, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.1669137}}
+{"time": 1761037616.2074122, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.2074094}}
+{"time": 1761037616.2479095, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.247907}}
+{"time": 1761037616.2883847, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.288382}}
+{"time": 1761037616.3288343, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.3288314}}
+{"time": 1761037616.3693106, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.3693068}}
+{"time": 1761037616.4098687, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.409864}}
+{"time": 1761037616.45047, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.4504673}}
+{"time": 1761037616.4910014, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.4909968}}
+{"time": 1761037616.531616, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.531612}}
+{"time": 1761037616.5721571, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.5721543}}
+{"time": 1761037616.612645, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.6126406}}
+{"time": 1761037616.653344, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.6533394}}
+{"time": 1761037616.6938732, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037616.7448852, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.744881}}
+{"time": 1761037616.7853947, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.7853913}}
+{"time": 1761037616.825925, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.825922}}
+{"time": 1761037616.866513, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.8665085}}
+{"time": 1761037616.9072223, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.9072165}}
+{"time": 1761037616.947947, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.9479427}}
+{"time": 1761037616.9886043, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037616.988599}}
+{"time": 1761037617.029331, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.0293252}}
+{"time": 1761037617.069825, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.0698206}}
+{"time": 1761037617.1105127, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.1105077}}
+{"time": 1761037617.1525438, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.1525404}}
+{"time": 1761037617.193108, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.1931047}}
+{"time": 1761037617.233685, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.2336807}}
+{"time": 1761037617.2742748, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.274272}}
+{"time": 1761037617.31469, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.3146873}}
+{"time": 1761037617.3551724, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.3551683}}
+{"time": 1761037617.395732, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.395729}}
+{"time": 1761037617.4361155, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.4361112}}
+{"time": 1761037617.4765067, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.4765048}}
+{"time": 1761037617.5169833, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037617.51698}}
+{"time": 1761037617.5574687, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037617.6086745, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.6086726}}
+{"time": 1761037617.649128, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.6491241}}
+{"time": 1761037617.689615, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.6896126}}
+{"time": 1761037617.7302234, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.7302182}}
+{"time": 1761037617.7709143, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.7709122}}
+{"time": 1761037617.8114288, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.811425}}
+{"time": 1761037617.851884, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.8518808}}
+{"time": 1761037617.8922722, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.8922687}}
+{"time": 1761037617.932831, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.9328263}}
+{"time": 1761037617.9733036, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037617.9733012}}
+{"time": 1761037618.0138443, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.0138388}}
+{"time": 1761037618.0545647, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.0545626}}
+{"time": 1761037618.0951092, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.0951025}}
+{"time": 1761037618.1357956, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.135793}}
+{"time": 1761037618.1762004, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.1761985}}
+{"time": 1761037618.2167113, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.2167075}}
+{"time": 1761037618.2572439, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.2572412}}
+{"time": 1761037618.2978323, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.297827}}
+{"time": 1761037618.338462, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.33846}}
+{"time": 1761037618.3790004, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037618.3789964}}
+{"time": 1761037618.4194314, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.3171247221960452}}
+{"time": 1761037618.4702272, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.4702246}}
+{"time": 1761037618.51071, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.510706}}
+{"time": 1761037618.5513957, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.5513933}}
+{"time": 1761037618.5917938, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.5917897}}
+{"time": 1761037618.6323006, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.6322982}}
+{"time": 1761037618.6728866, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.6728814}}
+{"time": 1761037618.7134886, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.7134864}}
+{"time": 1761037618.7539618, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.7539566}}
+{"time": 1761037618.7945678, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.7945642}}
+{"time": 1761037618.8350868, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.8350837}}
+{"time": 1761037618.8755677, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.8755622}}
+{"time": 1761037618.9161048, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.9161022}}
+{"time": 1761037618.9566479, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.9566429}}
+{"time": 1761037618.997238, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037618.9972358}}
+{"time": 1761037619.03779, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.0377853}}
+{"time": 1761037619.0783165, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.0783136}}
+{"time": 1761037619.1186676, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.1186652}}
+{"time": 1761037619.1590307, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.1590269}}
+{"time": 1761037619.1995134, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.1995113}}
+{"time": 1761037619.2400215, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.240015}}
+{"time": 1761037619.2805998, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.009672494500236375}}
+{"time": 1761037619.3317022, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.3317003}}
+{"time": 1761037619.3722038, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.3722}}
+{"time": 1761037619.4127216, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.4127169}}
+{"time": 1761037619.453261, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.4532566}}
+{"time": 1761037619.4937723, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.4937692}}
+{"time": 1761037619.5343566, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.5343509}}
+{"time": 1761037619.5751038, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.5750995}}
+{"time": 1761037619.6157746, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.6157696}}
+{"time": 1761037619.656526, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.6565232}}
+{"time": 1761037619.6969554, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.6969526}}
+{"time": 1761037619.7375004, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.7374964}}
+{"time": 1761037619.7780101, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.778007}}
+{"time": 1761037619.8185604, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.818555}}
+{"time": 1761037619.8596234, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.859622}}
+{"time": 1761037619.9000163, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.900014}}
+{"time": 1761037619.9404798, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.9404776}}
+{"time": 1761037619.981014, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037619.9810097}}
+{"time": 1761037620.0215063, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.0215044}}
+{"time": 1761037620.0618527, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.0618498}}
+{"time": 1761037620.102275, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.1022706}}
+{"time": 1761037620.1428397, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037620.1937687, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.1937668}}
+{"time": 1761037620.2341228, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.2341213}}
+{"time": 1761037620.2744472, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.2744458}}
+{"time": 1761037620.3149142, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.3149104}}
+{"time": 1761037620.3553362, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.3553338}}
+{"time": 1761037620.3959296, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.3959246}}
+{"time": 1761037620.4366026, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.436601}}
+{"time": 1761037620.4769988, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.476996}}
+{"time": 1761037620.5174298, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.5174282}}
+{"time": 1761037620.5579028, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.5578997}}
+{"time": 1761037620.5984862, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.598484}}
+{"time": 1761037620.639013, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.639008}}
+{"time": 1761037620.6795855, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.679583}}
+{"time": 1761037620.7200778, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.7200727}}
+{"time": 1761037620.7607503, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.7607481}}
+{"time": 1761037620.8012764, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.8012736}}
+{"time": 1761037620.8417752, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.8417735}}
+{"time": 1761037620.8821347, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.882133}}
+{"time": 1761037620.9225674, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.9225645}}
+{"time": 1761037620.9629807, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037620.9629788}}
+{"time": 1761037621.0033097, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037621.0542905, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.0542884}}
+{"time": 1761037621.0945926, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.09459}}
+{"time": 1761037621.1350284, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.1350248}}
+{"time": 1761037621.175489, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.1754868}}
+{"time": 1761037621.2159836, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.2159805}}
+{"time": 1761037621.256427, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.2564254}}
+{"time": 1761037621.2969851, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.29698}}
+{"time": 1761037621.3376393, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.3376367}}
+{"time": 1761037621.3781626, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.3781598}}
+{"time": 1761037621.4186878, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.4186862}}
+{"time": 1761037621.4591672, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.4591618}}
+{"time": 1761037621.4997234, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.4997196}}
+{"time": 1761037621.5402486, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.5402434}}
+{"time": 1761037621.5808916, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.5808897}}
+{"time": 1761037621.621522, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.621516}}
+{"time": 1761037621.6621711, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.6621685}}
+{"time": 1761037621.702685, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.702681}}
+{"time": 1761037621.7432868, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.743284}}
+{"time": 1761037621.7838106, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.7838056}}
+{"time": 1761037621.8243415, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.8243392}}
+{"time": 1761037621.8648903, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037621.9161177, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.9161162}}
+{"time": 1761037621.9565675, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.9565651}}
+{"time": 1761037621.9970386, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037621.997036}}
+{"time": 1761037622.0375757, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.0375714}}
+{"time": 1761037622.0782182, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.0782166}}
+{"time": 1761037622.118744, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.1187372}}
+{"time": 1761037622.1593149, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.159313}}
+{"time": 1761037622.1997914, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.1997862}}
+{"time": 1761037622.240347, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.240344}}
+{"time": 1761037622.2809067, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.2809014}}
+{"time": 1761037622.3215878, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.3215842}}
+{"time": 1761037622.3621004, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.3620956}}
+{"time": 1761037622.4028213, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.4028192}}
+{"time": 1761037622.4433532, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.44335}}
+{"time": 1761037622.4838917, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.4838898}}
+{"time": 1761037622.5243118, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.5243082}}
+{"time": 1761037622.5647619, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.5647602}}
+{"time": 1761037622.6051228, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.6051214}}
+{"time": 1761037622.6455445, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.6455429}}
+{"time": 1761037622.6859055, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.6859033}}
+{"time": 1761037622.7263029, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037622.777308, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.7773058}}
+{"time": 1761037622.8177538, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.817751}}
+{"time": 1761037622.8582428, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.85824}}
+{"time": 1761037622.8988218, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.8988183}}
+{"time": 1761037622.9393268, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.9393244}}
+{"time": 1761037622.9797447, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037622.979741}}
+{"time": 1761037623.0201693, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.0201664}}
+{"time": 1761037623.0606928, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.060688}}
+{"time": 1761037623.1012557, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.1012528}}
+{"time": 1761037623.1418061, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.1418014}}
+{"time": 1761037623.1824565, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.1824543}}
+{"time": 1761037623.2229176, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.2229154}}
+{"time": 1761037623.2632937, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.2632918}}
+{"time": 1761037623.3035738, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.3035717}}
+{"time": 1761037623.3440053, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.344003}}
+{"time": 1761037623.3844213, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.3844187}}
+{"time": 1761037623.4248683, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.4248633}}
+{"time": 1761037623.465493, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.4654915}}
+{"time": 1761037623.5058606, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.5058572}}
+{"time": 1761037623.5463314, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037623.5463295}}
+{"time": 1761037623.5866697, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.0}}
+{"time": 1761037623.6378515, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.6378462}}
+{"time": 1761037623.6785135, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.6785104}}
+{"time": 1761037623.7191744, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.7191715}}
+{"time": 1761037623.7595809, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.7595794}}
+{"time": 1761037623.799888, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.7998857}}
+{"time": 1761037623.840327, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.840324}}
+{"time": 1761037623.8807547, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.880752}}
+{"time": 1761037623.9212468, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.921243}}
+{"time": 1761037623.9617248, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037623.9617233}}
+{"time": 1761037624.0023065, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.0023005}}
+{"time": 1761037624.0429614, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.0429573}}
+{"time": 1761037624.0837095, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.0837035}}
+{"time": 1761037624.124504, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.124501}}
+{"time": 1761037624.164873, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.164871}}
+{"time": 1761037624.20535, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.205346}}
+{"time": 1761037624.2457883, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.2457862}}
+{"time": 1761037624.2862859, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.2862809}}
+{"time": 1761037624.3268406, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.326838}}
+{"time": 1761037624.3672194, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.3672163}}
+{"time": 1761037624.4076428, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.4076414}}
+{"time": 1761037624.4480162, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.16929783641549034}}
+{"time": 1761037624.4994383, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.4994342}}
+{"time": 1761037624.5399358, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.5399334}}
+{"time": 1761037624.580453, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.5804482}}
+{"time": 1761037624.6210358, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.6210334}}
+{"time": 1761037624.6614761, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.661473}}
+{"time": 1761037624.7020516, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.7020478}}
+{"time": 1761037624.742464, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.7424617}}
+{"time": 1761037624.783202, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.7831974}}
+{"time": 1761037624.823732, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.8237295}}
+{"time": 1761037624.864086, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.8640838}}
+{"time": 1761037624.904545, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.9045424}}
+{"time": 1761037624.944996, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.9449942}}
+{"time": 1761037624.9853218, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037624.9853191}}
+{"time": 1761037625.0257506, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.0257485}}
+{"time": 1761037625.0662403, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.066235}}
+{"time": 1761037625.1068819, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.1068792}}
+{"time": 1761037625.147329, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.1473236}}
+{"time": 1761037625.1879952, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.1879923}}
+{"time": 1761037625.2284284, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.2284255}}
+{"time": 1761037625.268867, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037625.2688618}}
+{"time": 1761037625.309372, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.23631912625520352}}
+{"time": 1761037625.3604398, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.3604352}}
+{"time": 1761037625.401094, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.4010906}}
+{"time": 1761037625.4414818, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.4414792}}
+{"time": 1761037625.4818823, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.4818778}}
+{"time": 1761037625.5223722, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.5223699}}
+{"time": 1761037625.5629988, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.562993}}
+{"time": 1761037625.6035583, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.6035569}}
+{"time": 1761037625.6440253, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.644021}}
+{"time": 1761037625.6845393, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.6845376}}
+{"time": 1761037625.7249174, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.7249148}}
+{"time": 1761037625.765415, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.7654119}}
+{"time": 1761037625.8057976, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.8057942}}
+{"time": 1761037625.846387, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.8463821}}
+{"time": 1761037625.8869245, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.8869207}}
+{"time": 1761037625.927316, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.9273121}}
+{"time": 1761037625.967754, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037625.967752}}
+{"time": 1761037626.0080845, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037626.008082}}
+{"time": 1761037626.0485454, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037626.0485415}}
+{"time": 1761037626.0890222, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037626.0890193}}
+{"time": 1761037626.129475, "attack": "throttle.sample", "info": {"mode": "brake", "throttle": 0.0, "brake": 1.0, "t": 1761037626.1294699}}
+{"time": 1761037626.1700084, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.006037672723024907}}
+{"time": 1761037626.221178, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.2211735}}
+{"time": 1761037626.2618334, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.2618318}}
+{"time": 1761037626.3021884, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.3021855}}
+{"time": 1761037626.3427393, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.342735}}
+{"time": 1761037626.3833559, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.383353}}
+{"time": 1761037626.4237947, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.42379}}
+{"time": 1761037626.464371, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.4643686}}
+{"time": 1761037626.5049207, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.504916}}
+{"time": 1761037626.5455642, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.5455618}}
+{"time": 1761037626.585995, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.58599}}
+{"time": 1761037626.6266844, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.6266813}}
+{"time": 1761037626.6671047, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.6671026}}
+{"time": 1761037626.7074585, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.707456}}
+{"time": 1761037626.7478418, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.7478395}}
+{"time": 1761037626.7882702, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.7882674}}
+{"time": 1761037626.8286572, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.828656}}
+{"time": 1761037626.8689861, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.8689845}}
+{"time": 1761037626.9094048, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.9094021}}
+{"time": 1761037626.949756, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.9497535}}
+{"time": 1761037626.990254, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1761037626.9902499}}
+{"time": 1761037627.0307238, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 0.22047019579303465}}
+{"time": 1761037627.0884452, "attack": "throttle.end", "info": {"final_speed_m_s": 0.22047019579303465}}
+{"time": 1761037634.763469, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1761037635.8187132, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037635.8187115}}
+{"time": 1761037635.8691382, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037635.8691354}}
+{"time": 1761037635.919921, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037635.9199185}}
+{"time": 1761037635.970224, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037635.9702215}}
+{"time": 1761037636.020573, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.0205715}}
+{"time": 1761037636.0710397, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.0710378}}
+{"time": 1761037636.1215212, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.1215193}}
+{"time": 1761037636.1719618, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.17196}}
+{"time": 1761037636.2223542, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.2223527}}
+{"time": 1761037636.2728527, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037636.272851}}
+{"time": 1761037637.1256278, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.1256242}}
+{"time": 1761037637.1762483, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.1762443}}
+{"time": 1761037637.2271054, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.2271004}}
+{"time": 1761037637.277733, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.2777288}}
+{"time": 1761037637.3283517, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.328349}}
+{"time": 1761037637.3788033, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.3788009}}
+{"time": 1761037637.429421, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.4294174}}
+{"time": 1761037637.4798696, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.4798682}}
+{"time": 1761037637.5302927, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.5302913}}
+{"time": 1761037637.5807197, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421, "t": 1761037637.5807185}}
+{"time": 1761037638.433677, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.4336717}}
+{"time": 1761037638.4844904, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.4844882}}
+{"time": 1761037638.5350173, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.5350156}}
+{"time": 1761037638.585457, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.585456}}
+{"time": 1761037638.635803, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.6358013}}
+{"time": 1761037638.6862082, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.686207}}
+{"time": 1761037638.7366204, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.7366192}}
+{"time": 1761037638.7869399, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.7869387}}
+{"time": 1761037638.8372908, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.8372896}}
+{"time": 1761037638.887605, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421, "t": 1761037638.887603}}
+{"time": 1761037639.4767165, "attack": "steering.end", "info": null}

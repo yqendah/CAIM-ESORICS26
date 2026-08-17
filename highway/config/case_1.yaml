@@ -1,0 +1,16 @@
+map: Town04
+weather: ClearNoon
+npc_count: 20
+duration: 180
+ego_model: vehicle.jeep.wrangler_rubicon
+speed_difference: 5.0
+distance_to_leading_vehicle: 8.0
+spawn:
+  location:
+    x: 181.216873
+    y: -367.956451
+    z: 0.281942
+  rotation:
+    pitch: 0.0
+    yaw: 0.429922
+    roll: 0.0

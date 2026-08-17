@@ -1,0 +1,638 @@
+[
+  {
+  "id": "DS1",
+  "name": "Loss of Lane Perception",
+  "description": "Camera and vision-based perception fail to detect lane markings due to adverse visibility, causing potential lane departure or instability.",
+  "impact_factors": {
+    "passenger_safety": 0.28,
+    "operational_limitation": 0.1,
+    "financial_loss": 0.14,
+    "privacy": 0.025
+  },
+  "context_profile": {
+    "sensor_layer": "any",
+    "active_attack_type": "any",
+    "attack_target_layer": "any",
+    "attack_duration": [0.0, 20.0],
+
+    "weather_type": "foggy",
+    "road_condition": "wet",
+    "time_of_day": "day",
+    "location_type": "highway",
+    "traffic_density": "light",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [20, 135],
+    "yaw_rate": [-1.2, 1.2],
+    "steering_angle": [-0.15, 0.15],
+    "steering_rate": [-0.2, 0.2],
+    "lateral_deviation": [0.6, 2.5],
+    "min_obstacle_distance": [10.0, 60.0],
+    "time_to_collision": [4.0, 15.0],
+    "lane_invasion_count": [1, 2],
+    "off_lane": true,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [40, 90],
+      "precipitation": [10, 30],
+      "fog_density": [30, 95],
+      "sun_altitude_angle": [5, 15],
+      "temperature": [5, 20],
+      "precipitation_deposits": [0.3, 0.6]
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-2.0, 0.0],
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-2.0, 2.0],
+      "roll_rate": [-0.3, 0.3],
+      "pitch_rate": [-0.3, 0.3],
+      "heading_error": [-3.0, 3.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 2.0]
+    }
+  },
+  "threshold_time": 250,
+  "severity_level": "high",
+  "detection_confidence": 0.85,
+  "linked_mitigations": ["M002", "M009", "M012"]
+},
+  {
+  "id": "DS2",
+  "name": "Inaccurate Localization",
+  "description": "GNSS spoofing causes deviation from true position, leading to unsafe or incorrect lane or route selection at high speed.",
+  "impact_factors": {
+    "passenger_safety": 0.134,
+    "operational_limitation": 0.085,
+    "financial_loss": 0.1,
+    "privacy": 0.075
+  },
+  "context_profile": {
+    "sensor_layer": "gps",
+    "active_attack_type": "gps_spoof_attack",
+    "attack_target_layer": "sensor",
+    "attack_duration": [0.01, 20.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [1, 135],
+    "yaw_rate": [-1.2, 1.2],
+    "steering_angle": [-0.1, 0.1],
+    "steering_rate": [-0.6, 0.6],
+    "lateral_deviation": [1.0, 3.2],
+    "min_obstacle_distance": [15.0, 150.0],
+    "time_to_collision": [7.0, 20.0],
+    "lane_invasion_count": [1, 3],
+    "off_lane": true,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [5, 20],
+      "precipitation": [0, 0],
+      "fog_density": [0, 5],
+      "sun_altitude_angle": [30, 50],
+      "temperature": [18, 25],
+      "precipitation_deposits": [0.0, 0.1]
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-1.5, 0.2],
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-2.0, 2.0],
+      "roll_rate": [-0.5, 0.5],
+      "pitch_rate": [-0.3, 0.3],
+      "heading_error": [-8.0, 8.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 2.0]
+    }
+  },
+  "threshold_time": 800,
+  "severity_level": "high",
+  "detection_confidence": 0.9,
+  "linked_mitigations": ["M012", "M013", "M020"]
+},
+  {
+  "id": "DS3",
+  "name": "Uncontrolled Steering",
+  "description": "Steering control attack leads to sudden wheel rotation at highway speeds under wet or low-friction conditions, causing vehicle drift or rollover.",
+  "impact_factors": {
+    "passenger_safety": 0.36,
+    "operational_limitation": 0.20,
+    "financial_loss": 0.1,
+    "privacy": 0.025
+  },
+  "context_profile": {
+    "sensor_layer": "steering",
+    "active_attack_type": "steering_override_attack",
+    "attack_target_layer": "control",
+    "attack_duration": [0.01, 5.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [20, 135],
+    "yaw_rate": [-8.0, 8.0],
+    "steering_angle": [-0.9, 0.9],
+    "steering_rate": [-0.2, 0.2],
+    "lateral_deviation": [-0.3, 0.3],
+    "longitudinal_acceleration": [2.5, 99.0],
+    "min_obstacle_distance": [0.0, 200.0],
+    "time_to_collision": [0.0, 200.0],
+    "lane_invasion_count": [0, 100],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 100],
+      "precipitation": [0, 100],
+      "fog_density": [0, 15],
+      "sun_altitude_angle": [0, 25],
+      "temperature": [0, 40],
+      "precipitation_deposits": [0, 0.2]
+    },
+
+    "safety_critical_dynamics": {
+      "roll_angle": [-15.0, 30.0],
+      "pitch_angle": [-5.0, 5.0],
+      "roll_rate": [-3.0, 3.0],
+      "pitch_rate": [-1.5, 1.5],
+      "heading_error": [-45.0, 180.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 30.0]
+    }
+  },
+  "threshold_time": 150,
+  "severity_level": "critical",
+  "detection_confidence": 0.88,
+  "linked_mitigations": ["M001", "M005", "M017", "M018"]
+},
+ {
+  "id": "DS4",
+  "name": "Unexpected Braking",
+  "description": "Unauthorized brake actuation leads to sudden deceleration in congested conditions, risking multi-vehicle collisions.",
+  "impact_factors": {
+    "passenger_safety": 0.34,
+    "operational_limitation": 0.17,
+    "financial_loss": 0.1,
+    "privacy": 0.025
+  },
+  "context_profile": {
+    "sensor_layer": "braking",
+    "active_attack_type": "throttle_brake_injection_attack",
+    "attack_target_layer": "control",
+    "attack_duration": [0.01, 3.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [5, 135],
+    "yaw_rate": [-2.0, 2.0],
+    "steering_angle": [-0.05, 0.05],
+    "steering_rate": [-2.5, 8.0],
+    "lateral_deviation": [0.7, 3.0],
+    "longitudinal_acceleration": [-80.0, -5.0],
+    "min_obstacle_distance": [0.5, 200.0],
+    "time_to_collision": [0.5, 200.0],
+    "lane_invasion_count": [0, 100],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 30],
+      "precipitation": [0, 30],
+      "fog_density": [0, 30],
+      "sun_altitude_angle": [0, 45],
+      "temperature": [0, 24],
+      "precipitation_deposits": [0, 0.2]
+    },
+
+    "safety_critical_dynamics": {
+      "roll_angle": [-5.0, 5.0],
+      "pitch_angle": [-2.5, 2.5],
+      "roll_rate": [-0.5, 0.5],
+      "pitch_rate": [-0.5, 0.5],
+      "heading_error": [-1.0, 1.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 5.0],
+      "center_of_mass": [0.0, 0.0]
+    }
+  },
+  "threshold_time": 150,
+  "severity_level": "high",
+  "detection_confidence": 0.9,
+  "linked_mitigations": ["M006", "M017", "M018"]
+},
+   {
+  "id": "DS5",
+  "name": "Unintended Acceleration",
+  "description": "Powertrain anomaly or spoofed control command triggers acceleration toward nearby obstacles or vehicles.",
+  "impact_factors": {
+    "passenger_safety": 0.34,
+    "operational_limitation": 0.18,
+    "financial_loss": 0.1,
+    "privacy": 0.025
+  },
+  "context_profile": {
+    "sensor_layer": "steering",
+    "active_attack_type": "steering_override_attack",
+    "attack_target_layer": "control",
+    "attack_duration": [0.5, 5.0],
+
+    "weather_type": "any",
+    "road_condition": "dry",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [20, 100],
+    "yaw_rate": [-0.2, 0.2],
+    "steering_angle": [-0.1, 0.1],
+    "steering_rate": [-0.2, 0.2],
+    "lateral_deviation": [0.0, 0.4],
+    "min_obstacle_distance": [0.3, 70],
+    "time_to_collision": [2.5, 10],
+    "lane_invasion_count": [0, 1],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 25],
+      "precipitation": [0, 0],
+      "fog_density": [0, 5],
+      "sun_altitude_angle": [0, 45],
+      "temperature": [0, 26],
+      "precipitation_deposits": [0, 0.2]
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [0.0, 5.0],
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-0.3, 0.3],
+      "roll_rate": [-0.5, 0.5],
+      "pitch_rate": [-0.3, 0.6],
+      "heading_error": [-1.0, 1.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 2.0],
+      "center_of_mass": [0.0, 0.0]
+    }
+  },
+  "threshold_time": 100,
+  "severity_level": "critical",
+  "detection_confidence": 0.92,
+  "linked_mitigations": ["M005", "M017", "M018"]
+},
+  {
+  "id": "DS6",
+  "name": "Control Signal Latency",
+  "description": "Processing or communication delay in control signals causes slow response to obstacles or dynamic conditions.",
+  "impact_factors": {
+    "passenger_safety": 0.18,
+    "operational_limitation": 0.13,
+    "financial_loss": 0.09,
+    "privacy": 0.02
+  },
+  "context_profile": {
+    "sensor_layer": ["gps","camera", "perception"],
+    "active_attack_type": ["gps_spoof_attack", "sensor_blinding_dos_attack"],
+    "attack_target_layer": "sensor",
+
+    "attack_duration": [0.01, 20.0],
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [1, 135],
+    "yaw_rate": [-1.2, 1.2],
+    "steering_angle": [-0.1, 0.1],
+    "steering_rate": [-0.6, 0.6],
+    "lateral_deviation": [0.4, 1.5],
+    "min_obstacle_distance": [15.0, 150.0],
+    "time_to_collision": [8.0, 22.0] ,
+    "lane_invasion_count": [1, 2],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 90],
+      "precipitation": [0, 80],
+      "fog_density": [0, 15],
+      "sun_altitude_angle": [0, 20],
+      "temperature": [0, 40],
+      "precipitation_deposits": [0.2, 0.5]
+    },
+   "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-1.5, 0.2],
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-2.0, 2.0],
+      "roll_rate": [-0.4, 0.4],
+      "pitch_rate": [-0.3, 0.3],
+      "heading_error": [-7.0, 7.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 2.0]
+    }
+  },
+  "threshold_time": 500,
+  "severity_level": "medium",
+  "detection_confidence": 0.87,
+  "linked_mitigations": ["M007", "M011", "M015"]
+},
+{
+  "id": "DS7",
+  "name": "Infotainment-Induced Distraction",
+  "description": "Infotainment or navigation ECU freeze during urban driving distracts the driver or disables rear-view camera systems.",
+  "impact_factors": {
+    "passenger_safety": 0.18,
+    "operational_limitation": 0.14,
+    "financial_loss": 0.09,
+    "privacy": 0.02
+  },
+  "context_profile": {
+    "sensor_layer": ["gps","camera", "perception"],
+    "active_attack_type": ["gps_spoof_attack", "sensor_blinding_dos_attack"],
+    "attack_target_layer": "sensor",
+    "attack_duration": [0.01, 20.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "manual",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+    
+    "system_speed": [1, 135],
+    "yaw_rate": [-1.2, 1.2],
+    "steering_angle": [-0.1, 0.1],
+    "steering_rate": [0.02, 0.25],
+    "lateral_deviation": [0.15, 0.8],
+    "min_obstacle_distance": [15, 160],
+    "time_to_collision": [7.0, 22.0] ,
+    "lane_invasion_count": [0, 1],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 30],
+      "precipitation": [0, 40],
+      "fog_density": [0, 50],
+      "sun_altitude_angle": [0, 40],
+      "temperature": [0, 35],
+      "precipitation_deposits": [0, 0.2]
+    },
+  "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-1.5, 0.3],
+        "roll_angle": [-2.0, 2.0],
+        "pitch_angle": [-2.0, 2.0],
+        "roll_rate": [-0.3, 0.3],
+        "pitch_rate": [-0.3, 0.3],
+        "heading_error": [-7.0, 7.0],
+        "wheel_lift_detected": false,
+        "num_rollover_left": 0,
+        "num_rollover_right": 0,
+        "max_roll_angle_observed": [0.0, 2.0]
+      }
+  },
+  "threshold_time": 3000,
+  "severity_level": "medium",
+  "detection_confidence": 0.8,
+  "linked_mitigations": ["M014", "M015", "M016"]
+},
+ {
+  "id": "DS8",
+  "name": "Trajectory Deviation",
+  "description": "Vehicle trajectory deviates due to incorrect perception or actuation, increasing collision risk with nearby road users.",
+  "impact_factors": {
+    "passenger_safety": 0.31,
+    "operational_limitation": 0.21,
+    "financial_loss": 0.2,
+    "privacy": 0.025
+  },
+  "context_profile": {
+    "sensor_layer": "control",
+    "active_attack_type": "any",
+    "attack_target_layer": "control",
+    "attack_duration": [0.1, 8.0],
+
+    "weather_type": "rainy",
+    "road_condition": "wet",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [10, 135],
+    "yaw_rate": [-0.8, 0.8],
+    "steering_angle": [-0.35, 0.35],
+    "steering_rate": [-0.6, 0.6],
+    "lateral_deviation": [0.8, 2.5],
+    "min_obstacle_distance": [1, 150.0],
+    "time_to_collision": [0.5, 100.0],
+    "lane_invasion_count": [1, 2],
+    "off_lane": true,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": [0, 80],
+      "precipitation": [0, 90],
+      "fog_density": [0, 10],
+      "sun_altitude_angle": [0, 20],
+      "temperature": [0, 40],
+      "precipitation_deposits": [0.5, 0.8]
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-4.0, 1.5],
+      "roll_angle": [-1.5, 1.5],
+      "pitch_angle": [-2.0, 2.0],
+      "roll_rate": [-0.5, 0.5],
+      "pitch_rate": [-0.5, 0.5],
+      "heading_error": [5.0, 25.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 1.5],
+      "center_of_mass": [0.0, 0.0]
+    }
+  },
+  "threshold_time": 400,
+  "severity_level": "high",
+  "detection_confidence": 0.9,
+  "linked_mitigations": ["M012", "M013", "M002"]
+},
+{
+  "id": "DS9",
+  "name": "Perception-Induced Control Inhibition",
+  "description": "Loss or suppression of actuator commands caused by GNSS spoofing or sensor-layer DoS, forcing degraded or fallback vehicle behavior despite healthy actuators.",
+  "impact_factors": {
+    "passenger_safety": 0.12,
+    "operational_limitation": 0.28,
+    "financial_loss": 0.1,
+    "privacy": 0.02
+  },
+  "context_profile": {
+    "sensor_layer": ["gps", "camera"],
+    "active_attack_type": ["gps_spoof_attack", "sensor_blinding_dos_attack"],
+    "attack_target_layer": "sensor",
+    "attack_duration": [0.01, 20.0],
+
+    "vehicle_mode": ["autonomous", "fallback"],
+    "ecu_health": [0.95, 1.0],
+    "ecu_firmware_integrity": [0.95, 1.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+
+    "system_speed": [3, 135],
+    "yaw_rate": [-1.2, 1.2],
+    "steering_angle": [-0.1, 0.1],
+    "steering_rate": [-0.02, 0.02],
+
+    "lateral_deviation": [0.3, 2.5],
+    "min_obstacle_distance": [15.0, 170.0],
+    "time_to_collision": [2.0, 10.0],
+    "lane_invasion_count": [0, 1],
+    "off_lane": false,
+    "collision_detected": false,
+
+    "weather_params": {
+      "cloudiness": "any",
+      "precipitation": "any",
+      "fog_density": "any",
+      "sun_altitude_angle": "any",
+      "temperature": "any",
+      "precipitation_deposits": "any"
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-0.5, 0.3],
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-2.0, 2.0],
+      "roll_rate": [-0.3, 0.3],
+      "pitch_rate": [-0.3, 0.3],
+      "heading_error": [10.0, 60.0],
+      "wheel_lift_detected": false,
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 2.0],
+      "center_of_mass": [0.0, 0.0]
+    }
+  },
+  "threshold_time": 200,
+  "severity_level": "medium",
+  "detection_confidence": 0.85,
+  "linked_mitigations": ["M017", "M018"]
+},
+  {
+  "id": "DS10",
+  "name": "Missed Obstacle Detection → Collision",
+  "description": "At attack prevents detection of static or slow-moving obstacles (vehicles, pedestrians, debris). At speed this can lead to late/no braking and collisions or severe evasive maneuvers.",
+  "impact_factors": {
+    "passenger_safety": 0.39,
+    "operational_limitation": 0.21,
+    "financial_loss": 0.15,
+    "privacy": 0.02
+  },
+  "context_profile": {
+    "sensor_layer": "any",
+    "active_attack_type": "any",
+    "attack_target_layer": "any",
+    "attack_duration": [0.01, 3.0],
+
+    "weather_type": "any",
+    "road_condition": "any",
+    "time_of_day": "any",
+    "location_type": "any",
+    "traffic_density": "any",
+    "vehicle_mode": "autonomous",
+    "ecu_health": [0.9, 1.0],
+    "ecu_firmware_integrity": [0.9, 1.0],
+
+    "system_speed": [10, 135],
+    "yaw_rate": [-8.0, 8.0],
+    "steering_angle": [-0.3, 0.3],
+    "steering_rate": [-3.0, 3.0], 
+    "lateral_deviation": [0.0, 1.5],
+    "min_obstacle_distance": [0.0, 5.0],
+    "time_to_collision": [0.0, 1.2],
+    "lane_invasion_count": [0, 1],
+    "off_lane": "any",
+    "collision_detected": "any",
+
+    "weather_params": {
+      "cloudiness": [0.0, 20.0],
+      "precipitation": [0.0, 0.0],
+      "fog_density": [0.0, 5.0],
+      "sun_altitude_angle": [0.0, 80.0],
+      "temperature": [10.0, 35.0],
+      "precipitation_deposits": [0.0, 0.1]
+    },
+
+    "safety_critical_dynamics": {
+      "longitudinal_acceleration": [-9.5, 0.2], 
+      "roll_angle": [-2.0, 2.0],
+      "pitch_angle": [-5.0, 2.0], 
+      "roll_rate": [-1.5, 1.5],
+      "pitch_rate": [-2.0, 2.0],
+      "heading_error": [-10.0, 10.0],
+      "wheel_lift_detected": "any",
+      "num_rollover_left": 0,
+      "num_rollover_right": 0,
+      "max_roll_angle_observed": [0.0, 5.0],
+      "center_of_mass": [0.0, 0.0]
+    }
+  },
+  "threshold_time": 200,
+  "severity_level": "critical",
+  "detection_confidence": 0.65,
+  "linked_mitigations": ["M001", "M019", "M020"]
+}
+
+]

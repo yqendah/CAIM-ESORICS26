@@ -1,0 +1,71 @@
+{
+  "last_update": "2025-11-04T12:34:56Z",
+  "scenario_weights": {
+    "DS1": {
+      "occurrences": 10,                
+      "average_risk": 0.82,             
+      "context_history": [
+        {
+          "weather": "rainy",
+          "traffic_density": "high",
+          "road_condition": "wet",
+          "system_speed": 80.5,
+          "time_of_day": "day",
+          "location": "highway",
+          "risk_value": 0.85,
+          "timestamp": "2025-11-04T11:30:00Z"
+        }
+      ]
+    },
+    "DS2": {
+      "occurrences": 5,
+      "average_risk": 0.76,
+      "context_history": []
+    }
+  },
+  "mitigation_effectiveness": {
+    "M001": {
+      "avg_response_time": 1.2,        
+      "avg_effectiveness": 0.88,  
+      "success_rate": 0.9,          
+      "applied_to": ["DS1", "DS4"],    
+      "context_history": [
+        {
+          "scenario_id": "DS1",
+          "weather": "rainy",
+          "traffic_density": "high",
+          "road_condition": "wet",
+          "system_speed": 80.5,
+          "effectiveness": 0.9,
+          "response_time": 1.3,
+          "timestamp": "2025-11-04T11:31:00Z"
+        }
+      ]
+    },
+    "M002": {
+      "avg_response_time": 0.8,
+      "avg_effectiveness": 0.82,
+      "success_rate": 0.85,
+      "applied_to": ["DS1", "DS3"],
+      "context_history": []
+    }
+  },
+  "attack_history": [
+    {
+      "attack_name": "steering_override_attack",
+      "scenario_id": "DS3",
+      "timestamp": "2025-11-04T11:30:00Z",
+      "detected": true,
+      "mitigation_applied": "M001",
+      "risk_value": 0.95,
+      "context": {
+        "weather": "rainy",
+        "traffic_density": "medium",
+        "road_condition": "slippery",
+        "system_speed": 45.0,
+        "time_of_day": "day",
+        "location": "urban"
+      }
+    }
+  ]
+}

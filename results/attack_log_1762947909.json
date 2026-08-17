@@ -1,0 +1,4 @@
+{"time": 1762947911.6520667, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9, "burst": 0.5, "pause": 0.8}}
+{"time": 1762947911.9043076, "attack": "steering.aborted_before_start", "info": null}
+{"time": 1762947932.7176497, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762947932.7684903, "attack": "throttle.aborted_before_start", "info": null}

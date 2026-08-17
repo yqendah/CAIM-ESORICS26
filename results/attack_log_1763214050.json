@@ -1,0 +1,7 @@
+{"time": 1763214056.7836208, "attack": "gps_spoof.start", "info": {"substr": "sensor.other.gnss", "start_after": 1.0, "duration": 15.0, "offset": [0.0006, -0.0004]}}
+{"time": 1763214057.3362179, "attack": "gps_spoof.aborted_before_start", "info": null}
+{"time": 1763214066.157948, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1763214066.2091403, "attack": "throttle.aborted_before_start", "info": null}
+{"time": 1763214158.0998821, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1763214159.2653441, "attack": "sensor_dos.destroyed", "info": {"old_id": 168, "type": "sensor.camera.rgb"}}
+{"time": 1763214169.4332137, "attack": "sensor_dos.respawned", "info": {"new_id": 172, "type": "sensor.camera.rgb"}}

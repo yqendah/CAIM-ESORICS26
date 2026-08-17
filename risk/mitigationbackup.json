@@ -1,0 +1,740 @@
+  {
+    "id": "M002",
+    "name": "redundant_sensor_fusion",
+    "description": "Activate redundant perception sources such as LiDAR and radar when camera or GNSS reliability decreases.",
+    "type": "software",
+    "activation_conditions": {
+      "sensor_confidence": 0.3,
+      "primary_sensor_failure": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "perception",
+      "weather_params": {
+        "cloudiness": [40, 70],
+        "precipitation": [10, 30],
+        "fog_density": [20, 50],
+        "sun_altitude_angle": [10, 35],
+        "temperature": [5, 25],
+        "precipitation_deposits": [2, 6]
+      },
+      "weather_type": "foggy_or_rainy",
+      "road_condition": "wet_or_icy",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 30,
+      "system_speed_max": 130
+    },
+    "operational_metrics": {
+      "cost": 6,
+      "benefit": 8,
+      "latency_ms": 80,
+      "impact_reduction": 0.35
+    },
+    "expected_effect": "Enhance perception reliability and reduce false negatives.",
+    "associated_components": ["LiDAR", "radar", "camera_fusion_unit"],
+    "recovery_actions": ["sensor_calibration", "data_consistency_check"]
+  },
+  {
+    "id": "M003",
+    "name": "ecu_restart",
+    "description": "Perform controlled restart of malfunctioning ECU with fail-safe transition to standby unit.",
+    "type": "software",
+    "activation_conditions": {
+      "ecu_health": 0.0,
+      "system_freeze_detected": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [20, 40],
+        "precipitation": [0, 10],
+        "fog_density": [0, 15],
+        "sun_altitude_angle": [20, 40],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_partly_cloudy",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 80
+    },
+    "operational_metrics": {
+      "cost": 3,
+      "benefit": 7,
+      "latency_ms": 120,
+      "impact_reduction": 0.25
+    },
+    "expected_effect": "Restore ECU responsiveness and prevent cascading control faults.",
+    "associated_components": ["control_ecu", "infotainment_ecu"],
+    "recovery_actions": ["system_integrity_check", "restore_backup_config"]
+  },
+  {
+    "id": "M004",
+    "name": "network_isolation_and_rerouting",
+    "description": "Isolate compromised ECU or CAN segment and reroute communication through secure gateway to maintain minimal functionality.",
+    "type": "network",
+    "activation_conditions": {
+      "detected_intrusion": true,
+      "network_anomaly_score": 0.8
+    },
+    "contextual_parameters": {
+      "sensor_layer": "communication",
+      "weather_params": {
+        "cloudiness": [30, 60],
+        "precipitation": [5, 20],
+        "fog_density": [5, 25],
+        "sun_altitude_angle": [15, 40],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 3]
+      },
+      "weather_type": "overcast_or_mild_rain",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "medium",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 5,
+      "benefit": 9,
+      "latency_ms": 300,
+      "impact_reduction": 0.5
+    },
+    "expected_effect": "Limit attack propagation and maintain operational safety.",
+    "associated_components": ["CAN_gateway", "diagnostic_bus"],
+    "recovery_actions": ["restore_communication_path", "enable_backup_route"]
+  },
+  {
+    "id": "M005",
+    "name": "notify_driver_a_security_update_is_required",
+    "description": "Notify the driver of a security breach, enforcing strict validation for all remote and inter-ECU commands.",
+    "type": "software",
+    "activation_conditions": {
+      "unauthorized_command_detected": true
+    },
+    "contextual_parameters": {
+        "sensor_layer": "control",
+        "weather_params": {
+          "cloudiness": [30, 50],
+          "precipitation": [5, 15],
+          "fog_density": [10, 30],
+          "sun_altitude_angle": [25, 45],
+          "temperature": [10, 25],
+          "precipitation_deposits": [1, 3]
+        },
+        "weather_type": "overcast",
+        "road_condition": "dry_or_wet",
+        "location_type": "any",
+        "traffic_density": "medium",
+        "system_speed_min": 0,
+        "system_speed_max": 190
+      },
+    "operational_metrics": {
+      "cost": 4,
+      "benefit": 10,
+      "latency_ms": 30,
+      "impact_reduction": 0.4
+    },
+    "expected_effect": "Prevent spoofed or malicious control commands.",
+    "associated_components": ["communication_module", "gateway_ecu"],
+    "recovery_actions": ["block_command_source", "notify_security_monitor"]
+  },
+  {
+    "id": "M006",
+    "name": "adaptive_braking_override",
+    "description": "Temporarily override automated braking behavior and hand control to the driver when false positives are detected.",
+    "type": "control",
+    "activation_conditions": {
+      "false_braking_detected": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [10, 40],
+        "precipitation": [0, 15],
+        "fog_density": [0, 10],
+        "sun_altitude_angle": [20, 45],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_overcast",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 10,
+      "system_speed_max": 80
+    },
+    "operational_metrics": {
+      "cost": 2,
+      "benefit": 6,
+      "latency_ms": 40,
+      "impact_reduction": 0.25
+    },
+    "expected_effect": "Prevent abrupt deceleration due to faulty sensor input.",
+    "associated_components": ["brake_actuator", "control_ecu"],
+    "recovery_actions": ["sensor_recalibration"]
+  }
+  ,
+  {
+    "id": "M007",
+    "name": "system_resource_reallocation",
+    "description": "Reallocate CPU and memory resources dynamically from non-critical to critical tasks during overload.",
+    "type": "software",
+    "activation_conditions": {
+      "cpu_load": 0.9,
+      "critical_task_latency": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "infotainment",
+      "weather_params": {
+        "cloudiness": [20, 60],
+        "precipitation": [0, 20],
+        "fog_density": [0, 15],
+        "sun_altitude_angle": [15, 50],
+        "temperature": [10, 30],
+        "precipitation_deposits": [0, 3]
+      },
+      "weather_type": "any",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 3,
+      "benefit": 8,
+      "latency_ms": 200,
+      "impact_reduction": 0.3
+    },
+    "expected_effect": "Prevent infotainment-induced control lag or freeze.",
+    "associated_components": ["infotainment_ecu", "gateway_ecu"],
+    "recovery_actions": ["restore_normal_priority_after_stabilization"]
+  },
+  {
+    "id": "M008",
+    "name": "dynamic_function_reassignment",
+    "description": "Temporarily reassign control functions from a faulty ECU to a healthy redundant unit.",
+    "type": "hardware",
+    "activation_conditions": {
+      "ecu_health": 0.2,
+      "redundant_unit_available": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [30, 50],
+        "precipitation": [5, 15],
+        "fog_density": [5, 20],
+        "sun_altitude_angle": [20, 40],
+        "temperature": [10, 25],
+        "precipitation_deposits": [1, 3]
+      },
+      "weather_type": "overcast",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "medium",
+      "system_speed_min": 0,
+      "system_speed_max": 130
+    },
+    "operational_metrics": {
+      "cost": 7,
+      "benefit": 9,
+      "latency_ms": 250,
+      "impact_reduction": 0.55
+    },
+    "expected_effect": "Ensure continued availability of critical functions under fault.",
+    "associated_components": ["control_ecu", "redundant_ecu"],
+    "recovery_actions": ["synchronize_state", "restore_primary_control"]
+  },
+  {
+    "id": "M009",
+    "name": "secure_boot_enforcement",
+    "description": "Ensure ECUs only boot with authenticated firmware to prevent malware injection.",
+    "type": "software",
+    "activation_conditions": {
+      "unauthorized_firmware_detected": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [10, 30],
+        "precipitation": [0, 10],
+        "fog_density": [0, 10],
+        "sun_altitude_angle": [30, 60],
+        "temperature": [15, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_partly_cloudy",
+      "road_condition": "dry",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 5,
+      "benefit": 9,
+      "latency_ms": 100,
+      "impact_reduction": 0.6
+    },
+    "expected_effect": "Prevent malware from executing on ECU startup.",
+    "associated_components": ["control_ecu", "security_module"],
+    "recovery_actions": ["reflash_secure_firmware"]
+  },
+  {
+    "id": "M010",
+    "name": "over_the_air_update_validation",
+    "description": "Validate OTA updates with cryptographic signatures before installation.",
+    "type": "software",
+    "activation_conditions": {
+      "incoming_update_detected": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "infotainment",
+      "weather_params": {
+        "cloudiness": [10, 40],
+        "precipitation": [0, 10],
+        "fog_density": [0, 5],
+        "sun_altitude_angle": [30, 60],
+        "temperature": [15, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny",
+      "road_condition": "dry",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 130
+    },
+    "operational_metrics": {
+      "cost": 4,
+      "benefit": 8,
+      "latency_ms": 150,
+      "impact_reduction": 0.5
+    },
+    "expected_effect": "Prevent malicious OTA updates from compromising the system.",
+    "associated_components": ["infotainment_ecu", "gateway_ecu"],
+    "recovery_actions": ["rollback_update", "notify_security_team"]
+  },
+  {
+    "id": "M011",
+    "name": "intrusion_detection_system_activation",
+    "description": "Enable IDS to detect anomalous network or ECU behavior in real-time.",
+    "type": "network",
+    "activation_conditions": {
+      "network_anomaly_score": 0.7
+    },
+    "contextual_parameters": {
+      "sensor_layer": "communication",
+      "weather_params": {
+        "cloudiness": [20, 40],
+        "precipitation": [0, 15],
+        "fog_density": [0, 10],
+        "sun_altitude_angle": [25, 50],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 3]
+      },
+      "weather_type": "any",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 6,
+      "benefit": 9,
+      "latency_ms": 250,
+      "impact_reduction": 0.55
+    },
+    "expected_effect": "Detect malicious activities quickly to prevent escalation.",
+    "associated_components": ["CAN_gateway", "diagnostic_bus", "security_module"],
+    "recovery_actions": ["isolate_compromised_segment", "log_event_for_analysis"]
+  },
+  {
+    "id": "M012",
+    "name": "redundant_power_supply",
+    "description": "Switch to backup power for critical ECUs when primary supply fails.",
+    "type": "hardware",
+    "activation_conditions": {
+      "main_power_drop": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [20, 40],
+        "precipitation": [0, 20],
+        "fog_density": [0, 10],
+        "sun_altitude_angle": [20, 50],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 3]
+      },
+      "weather_type": "any",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "medium",
+      "system_speed_min": 0,
+      "system_speed_max": 100
+    },
+    "operational_metrics": {
+      "cost": 8,
+      "benefit": 9,
+      "latency_ms": 50,
+      "impact_reduction": 0.6
+    },
+    "expected_effect": "Maintain control ECU functionality under power failure.",
+    "associated_components": ["control_ecu", "backup_power_unit"],
+    "recovery_actions": ["switch_to_primary_when_stable"]
+  },
+  {
+    "id": "M013",
+    "name": "emergency_braking_override",
+    "description": "Temporarily hand control to driver during false positive or sensor anomalies affecting braking.",
+    "type": "control",
+    "activation_conditions": {
+      "false_braking_detected": true,
+      "speed": 0.2
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [10, 30],
+        "precipitation": [0, 15],
+        "fog_density": [0, 10],
+        "sun_altitude_angle": [25, 50],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_partly_cloudy",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 90
+    },
+    "operational_metrics": {
+      "cost": 3,
+      "benefit": 7,
+      "latency_ms": 60,
+      "impact_reduction": 0.6
+    },
+    "expected_effect": "Prevent unsafe braking events and ensure driver safety.",
+    "associated_components": ["brake_actuator", "control_ecu"],
+    "recovery_actions": ["sensor_recalibration"]
+  },
+   {
+    "id": "M014",
+    "name": "firewall_enforcement",
+    "description": "Block unauthorized external or internal communication requests to ECUs.",
+    "type": "network",
+    "activation_conditions": {
+      "unauthorized_access_attempt": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "communication",
+      "weather_params": {
+        "cloudiness": [10, 30],
+        "precipitation": [0, 10],
+        "fog_density": [0, 5],
+        "sun_altitude_angle": [20, 50],
+        "temperature": [15, 25],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_partly_cloudy",
+      "road_condition": "dry_or_wet",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 5,
+      "benefit": 8,
+      "latency_ms": 100,
+      "impact_reduction": 0.5
+    },
+    "expected_effect": "Prevent malicious network traffic from affecting ECUs.",
+    "associated_components": ["CAN_gateway", "security_module"],
+    "recovery_actions": ["update_firewall_rules"]
+  },
+  {
+    "id": "M015",
+    "name": "lane_keep_assist_override",
+    "description": "Hand control back to driver when lane detection sensors fail or provide conflicting data.",
+    "type": "control",
+    "activation_conditions": {
+      "lane_detection_conflict": true,
+      "system_speed": 0.2
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [20, 40],
+        "precipitation": [0, 20],
+        "fog_density": [0, 15],
+        "sun_altitude_angle": [25, 50],
+        "temperature": [10, 25],
+        "precipitation_deposits": [0, 3]
+      },
+      "weather_type": "any",
+      "road_condition": "dry_or_wet",
+      "location_type": "highway",
+      "traffic_density": "medium",
+      "system_speed_min": 30,
+      "system_speed_max": 130
+    },
+    "operational_metrics": {
+      "cost": 3,
+      "benefit": 7,
+      "latency_ms": 50,
+      "impact_reduction": 0.3
+    },
+    "expected_effect": "Prevent lane departure due to sensor faults.",
+    "associated_components": ["steering_actuator", "control_ecu", "camera_unit"],
+    "recovery_actions": ["sensor_recalibration", "driver_notification"]
+  },
+  {
+    "id": "M016",
+    "name": "temperature_based_throttle_limiting",
+    "description": "Reduce engine output to prevent overheating when thermal sensors indicate high temperatures.",
+    "type": "control",
+    "activation_conditions": {
+      "engine_temperature": 95
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [10, 40],
+        "precipitation": [0, 10],
+        "fog_density": [0, 5],
+        "sun_altitude_angle": [30, 60],
+        "temperature": [25, 40],
+        "precipitation_deposits": [0, 2]
+      },
+      "weather_type": "sunny_or_clear",
+      "road_condition": "dry",
+      "location_type": "any",
+      "traffic_density": "low_to_medium",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 2,
+      "benefit": 6,
+      "latency_ms": 30,
+      "impact_reduction": 0.25
+    },
+    "expected_effect": "Prevent engine damage and maintain safe operation.",
+    "associated_components": ["engine_ecu", "temperature_sensor"],
+    "recovery_actions": ["gradual_cooling", "restore_normal_throttle"]
+  },
+  {
+    "id": "M017",
+    "name": "redundant_navigation_activation",
+    "description": "Switch to backup GNSS or map data if primary navigation source is unreliable.",
+    "type": "software",
+    "activation_conditions": {
+      "gnss_signal_quality": 0.4
+    },
+    "contextual_parameters": {
+      "sensor_layer": "perception",
+      "weather_params": {
+        "cloudiness": [30, 60],
+        "precipitation": [10, 30],
+        "fog_density": [5, 20],
+        "sun_altitude_angle": [15, 45],
+        "temperature": [5, 25],
+        "precipitation_deposits": [1, 4]
+      },
+      "weather_type": "foggy_or_rainy",
+      "road_condition": "wet_or_dry",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 20,
+      "system_speed_max": 100
+    },
+    "operational_metrics": {
+      "cost": 4,
+      "benefit": 8,
+      "latency_ms": 70,
+      "impact_reduction": 0.35
+    },
+    "expected_effect": "Maintain navigation reliability and reduce routing errors.",
+    "associated_components": ["GNSS_module", "map_server", "navigation_ecu"],
+    "recovery_actions": ["switch_to_backup_source", "update_map_cache"]
+  },
+  {
+    "id": "M018",
+    "name": "critical_ecu_health_monitoring",
+    "description": "Continuously monitor key ECUs for abnormal behavior and preemptively alert the system.",
+    "type": "software",
+    "activation_conditions": {
+      "ecu_health_score": 0.5
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [0, 80],
+        "precipitation": [0, 40],
+        "fog_density": [0, 30],
+        "sun_altitude_angle": [-10, 80],
+        "temperature": [-10, 35],
+        "precipitation_deposits": [0, 10]
+      },
+      "weather_type": "any",
+      "road_condition": "any",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 0,
+      "system_speed_max": 120
+    },
+    "operational_metrics": {
+      "cost": 4,
+      "benefit": 9,
+      "latency_ms": 180,
+      "impact_reduction": 0.55
+    },
+    "expected_effect": "Detect early signs of ECU failure and reduce system risk.",
+    "associated_components": ["control_ecu", "infotainment_ecu", "diagnostic_module"],
+    "recovery_actions": ["alert_driver", "initiate_safe_mode"]
+  },
+  {
+    "id": "M019",
+    "name": "dynamic_traffic_adaptation",
+    "description": "Adapt vehicle behavior based on traffic density and road conditions to avoid unsafe maneuvers.",
+    "type": "control",
+    "activation_conditions": {
+      "traffic_density": "high",
+      "road_condition": "wet_or_icy"
+    },
+    "contextual_parameters": {
+      "sensor_layer": "perception",
+      "weather_params": {
+        "cloudiness": [30, 50],
+        "precipitation": [10, 30],
+        "fog_density": [5, 20],
+        "sun_altitude_angle": [15, 40],
+        "temperature": [5, 20],
+        "precipitation_deposits": [1, 4]
+      },
+      "weather_type": "foggy_or_rainy",
+      "road_condition": "wet_or_icy",
+      "location_type": "any",
+      "traffic_density": "high",
+      "system_speed_min": 20,
+      "system_speed_max": 90
+    },
+    "operational_metrics": {
+      "cost": 3,
+      "benefit": 8,
+      "latency_ms": 50,
+      "impact_reduction": 0.6
+    },
+    "expected_effect": "Reduce risk of collisions and maintain smooth vehicle operation.",
+    "associated_components": ["control_ecu", "perception_module", "brake_actuator"],
+    "recovery_actions": ["notify_driver", "adjust_speed_and_distance"]
+  },
+  {
+    "id": "M020",
+    "name": "emergency_stop_activation",
+    "description": "Trigger immediate full stop when imminent collision or catastrophic ECU failure is detected.",
+    "type": "control",
+    "activation_conditions": {
+      "collision_risk_score": 0.9,
+      "critical_ecu_failure": true
+    },
+    "contextual_parameters": {
+      "sensor_layer": "control",
+      "weather_params": {
+        "cloudiness": [30, 60],
+        "precipitation": [10, 30],
+        "fog_density": [5, 20],
+        "sun_altitude_angle": [10, 30],
+        "temperature": [5, 20],
+        "precipitation_deposits": [1, 5]
+      },
+      "weather_type": "foggy_or_rainy",
+      "road_condition": "wet_or_icy",
+      "location_type": "any",
+      "traffic_density": "medium_to_high",
+      "system_speed_min": 30,
+      "system_speed_max": 130
+    },
+    "operational_metrics": {
+      "cost": 4,
+      "benefit": 10,
+      "latency_ms": 20,
+      "impact_reduction": 0.7
+    },
+    "expected_effect": "Prevent imminent collisions and catastrophic failures.",
+    "associated_components": ["brake_actuator", "control_ecu", "safety_module"],
+    "recovery_actions": ["system_restart", "driver_notification"]
+  }
+  
+  [
+    {
+  "id": "M001",
+  "name": "enter_safe_mode",
+  "description": "Gradually limit vehicle functions to essential safety operations, maintaining steering and braking control while disabling non-critical subsystems.",
+  "type": "software",
+  "activation_conditions": {
+    "ecu_health": 0.3,
+    "unexpected_behavior_detected": true
+  },
+  "contextual_parameters": {
+    "sensor_layer": "control",
+    "active_attack_type": null,
+    "attack_target_layer": null,
+    "attack_duration": 0.0,
+    "vehicle_mode": "fallback",
+    "weather_params": {
+      "cloudiness": [10, 30],
+      "precipitation": [0, 15],
+      "fog_density": [0, 10],
+      "sun_altitude_angle": [20, 50],
+      "temperature": [10, 25],
+      "precipitation_deposits": [0, 2]
+    },
+    "weather_type": "sunny_or_partly_cloudy",
+    "road_condition": "dry_or_wet",
+    "time_of_day": "day",
+    "location_type": "any",
+    "traffic_density": "medium",
+    "system_speed": [0, 120],
+    "yaw_rate": [0, 0.5],
+    "steering_angle": [-15, 15],
+    "steering_rate": [0, 0.5],
+    "lateral_deviation": [0, 1.5],
+    "min_obstacle_distance": [2, 50],
+    "time_to_collision": [1, 10],
+    "lane_invasion_count": [0, 2],
+    "longitudinal_acceleration": [-2, 2],
+    "lateral_acceleration": [-1.5, 1.5],
+    "roll_angle": [-5, 5],
+    "pitch_angle": [-3, 3],
+    "roll_rate": [0, 0.2],
+    "pitch_rate": [0, 0.1],
+    "sideslip_angle": [-2, 2],
+    "heading_error": [-5, 5],
+    "rollover_risk_index": [0.0, 0.2],
+    "wheel_lift_detected": false,
+    "num_rollover_left": 0,
+    "num_rollover_right": 0,
+    "max_roll_angle_observed": 5
+  },
+  "operational_metrics": {
+    "cost": 3,
+    "benefit": 7,
+    "latency_ms": 60,
+    "impact_reduction": 0.7
+  },
+  "expected_effect": "Maintain safety while preventing escalation of system faults.",
+  "associated_components": ["ECU", "vehicle_control_module"],
+  "recovery_actions": ["reinitialize_modules", "restart_ecu"]
+}
+  
+  ]
+

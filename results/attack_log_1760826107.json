@@ -1,0 +1,35 @@
+{"time": 1760826135.096458, "attack": "steering.start", "info": {"start_after": 1.0, "duration": 10.0, "magnitude": 0.9}}
+{"time": 1760826136.0979228, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421}}
+{"time": 1760826137.410252, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421}}
+{"time": 1760826138.7230227, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421}}
+{"time": 1760826140.0340302, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421}}
+{"time": 1760826141.3444717, "attack": "steering.pulse", "info": {"steer": 0.8999999761581421}}
+{"time": 1760826142.6572948, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421}}
+{"time": 1760826143.9689133, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421}}
+{"time": 1760826145.2804475, "attack": "steering.pulse", "info": {"steer": -0.8999999761581421}}
+{"time": 1760826146.5917628, "attack": "steering.end", "info": null}
+{"time": 1760826253.9452226, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0}}
+{"time": 1760826254.9571745, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826255.5626905, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826256.1682692, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826256.7738025, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826257.3789911, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826257.9840107, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826258.588744, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826259.1943603, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826259.7999914, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826260.4055781, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826261.0109403, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826261.616205, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826262.2221968, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826262.827676, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826263.4328418, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826264.0379927, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826264.643059, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826265.24888, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826265.8541524, "attack": "throttle.pulse", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0}}
+{"time": 1760826266.46007, "attack": "throttle.pulse", "info": {"mode": "brake", "throttle": 0.0, "brake": 0.8999999761581421}}
+{"time": 1760826267.065109, "attack": "throttle.end", "info": null}
+{"time": 1760826277.4418552, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1760826278.6825378, "attack": "sensor_dos.destroyed", "info": {"id": 168, "type": "sensor.camera.rgb"}}
+{"time": 1760826288.8512132, "attack": "sensor_dos.respawn_error", "info": {"err": "unable to attach actor: parent actor not found"}}

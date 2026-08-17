@@ -1,0 +1,17 @@
+{"time": 1762866928.7624686, "attack": "throttle.start", "info": {"start_after": 1.0, "duration": 12.0, "throttle_val": 0.9, "brake_val": 1.0, "pulse_interval": 0.8}}
+{"time": 1762866929.8547063, "attack": "throttle.pre_attack_speed", "info": {"speed_m_s": 8.406810452534373}}
+{"time": 1762866929.8550992, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866929.855097}}
+{"time": 1762866929.8956084, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866929.8956048}}
+{"time": 1762866929.9362352, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866929.936232}}
+{"time": 1762866929.9766438, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866929.9766402}}
+{"time": 1762866930.0171313, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.017128}}
+{"time": 1762866930.057637, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.0576308}}
+{"time": 1762866930.0980978, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.098095}}
+{"time": 1762866930.1385405, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.1385381}}
+{"time": 1762866930.1789627, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.17896}}
+{"time": 1762866930.2194335, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.2194307}}
+{"time": 1762866930.2598712, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.2598686}}
+{"time": 1762866930.300386, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.3003821}}
+{"time": 1762866930.3409507, "attack": "throttle.sample", "info": {"mode": "throttle", "throttle": 0.8999999761581421, "brake": 0.0, "t": 1762866930.340948}}
+{"time": 1762866930.381418, "attack": "throttle.post_pulse_speed", "info": {"speed_m_s": 10.07483135313869}}
+{"time": 1762866930.3908994, "attack": "throttle.end", "info": {"final_speed_m_s": 10.07483135313869}}

@@ -1,0 +1,3 @@
+{"time": 1762772146.3193011, "attack": "sensor_dos.start", "info": {"substr": "sensor.camera", "start_after": 1.0, "duration": 10.0}}
+{"time": 1762772147.4349353, "attack": "sensor_dos.destroyed", "info": {"old_id": 168, "type": "sensor.camera.rgb"}}
+{"time": 1762772147.736163, "attack": "sensor_dos.aborted_during_down", "info": null}
